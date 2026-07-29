@@ -1,0 +1,128 @@
+// Local dev uses SQLite so the app runs with zero external services.
+// To deploy (e.g. Vercel + Neon/Supabase), change provider to "postgresql"
+// and point DATABASE_URL at your Postgres instance. No model changes needed.
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ---------------------------------------------------------------- Auth.js ---
+
+model User {
+  id            String    @id @default(cuid())
+  name          String?
+  email         String?   @unique
+  emailVerified DateTime?
+  image         String?
+  createdAt     DateTime  @default(now())
+
+  accounts Account[]
+  sessions Session[]
+  attempts Attempt[]
+  mastery  QuestionStat[]
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String?
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+}
+
+// ------------------------------------------------------------ Study data ---
+
+/// One quiz sitting.
+model Attempt {
+  id          String    @id @default(cuid())
+  userId      String
+  /// balanced | weakness | topic | missed | exam
+  mode        String
+  /// NATIONAL | KY_STATE | BOTH
+  portion     String
+  /// JSON array of topic names when mode = "topic".
+  topics      String?
+  questionIds String
+  timeLimitSec Int?
+  startedAt   DateTime  @default(now())
+  completedAt DateTime?
+  totalCount  Int
+  correctCount Int      @default(0)
+
+  user      User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  responses Response[]
+
+  @@index([userId, startedAt])
+}
+
+/// One answered question inside an attempt. Topic and portion are denormalized
+/// so analytics can aggregate without loading the question bank.
+model Response {
+  id         String   @id @default(cuid())
+  attemptId  String
+  questionId String
+  topic      String
+  portion    String
+  /// The letter the user picked, or null if left blank.
+  selected   String?
+  correct    Boolean
+  seconds    Int?
+  answeredAt DateTime @default(now())
+
+  attempt Attempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+
+  @@index([attemptId])
+  @@index([questionId])
+}
+
+/// Rolling per-question mastery, used for spaced repetition and "missed" quizzes.
+model QuestionStat {
+  id          String   @id @default(cuid())
+  userId      String
+  questionId  String
+  topic       String
+  portion     String
+  timesSeen   Int      @default(0)
+  timesCorrect Int     @default(0)
+  /// Consecutive correct answers; resets to 0 on a miss.
+  streak      Int      @default(0)
+  lastSeenAt  DateTime @default(now())
+  lastCorrect Boolean  @default(false)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, questionId])
+  @@index([userId, topic])
+}

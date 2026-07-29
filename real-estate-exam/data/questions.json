@@ -1,0 +1,4035 @@
+{
+  "source": "Google Drive · Real Estate Exam · KY_Real_Estate_Question_Bank.md",
+  "generatedBy": "scripts/parse-bank.mjs",
+  "count": 200,
+  "topics": [
+    "Property, Estates & Bundle of Rights",
+    "Encumbrances: Liens, Easements & Encroachments",
+    "Legal Descriptions",
+    "Land Use Controls & Government Powers",
+    "Valuation & Appraisal",
+    "Financing Concepts & Instruments",
+    "Financing Laws & Government Programs",
+    "Agency",
+    "Contracts",
+    "Listing & Buyer Agreements",
+    "Property Disclosures & Environmental",
+    "Transfer of Title, Deeds & Recording",
+    "Leasing & Property Management",
+    "Fair Housing",
+    "Practice of Real Estate: Antitrust, Ethics, Advertising & Trust Accounts",
+    "Real Estate Math (fully worked)",
+    "Kentucky Real Estate Commission (KREC)",
+    "Kentucky Licensing Requirements",
+    "Renewal, Continuing & Post-License Education",
+    "Brokerage, Escrow & Trust Accounts",
+    "Kentucky Agency, Disclosures & Advertising",
+    "Kentucky Discipline & Recovery Fund"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "number": 1,
+      "portion": "NATIONAL",
+      "topic": "Property, Estates & Bundle of Rights",
+      "question": "Which best describes *real property*?",
+      "choices": {
+        "A": "All movable belongings like furniture and vehicles",
+        "B": "The land, everything permanently attached to it, and the bundle of legal rights that come with it",
+        "C": "Only the physical structures on a parcel",
+        "D": "Stocks, bonds, and other intangible assets"
+      },
+      "answer": "B",
+      "explanation": "Real property = the land + permanent attachments (improvements, fixtures) + the associated legal rights.",
+      "choiceNotes": {
+        "A": "A is wrong — that's **personal property** (a.k.a. chattel), which is movable and not \"real.\"",
+        "C": "C is wrong — it omits the land itself and, critically, the *rights*. Real property is more than buildings.",
+        "D": "D is wrong — securities are intangible personal property, not real estate."
+      }
+    },
+    {
+      "id": "q002",
+      "number": 2,
+      "portion": "NATIONAL",
+      "topic": "Property, Estates & Bundle of Rights",
+      "question": "The \"bundle of rights\" in real property ownership includes all of the following EXCEPT:",
+      "choices": {
+        "A": "The right to possess and use the property",
+        "B": "The right to exclude others",
+        "C": "The right to transfer or encumber the property",
+        "D": "The right to violate local zoning ordinances"
+      },
+      "answer": "D",
+      "explanation": "Ownership rights (possess, use, exclude, transfer/dispose, encumber, enjoy) are always subject to government limits like zoning.",
+      "choiceNotes": {
+        "A": "A, B, C are wrong choices — because each *is* a genuine stick in the bundle.",
+        "B": "A, B, C are wrong choices — because each *is* a genuine stick in the bundle.",
+        "C": "A, B, C are wrong choices — because each *is* a genuine stick in the bundle.",
+        "D": "D is correct as the answer — no ownership right lets you override the government's police power. Zoning binds every owner."
+      }
+    },
+    {
+      "id": "q003",
+      "number": 3,
+      "portion": "NATIONAL",
+      "topic": "Property, Estates & Bundle of Rights",
+      "question": "A homeowner planted tomatoes and installed a built-in bookshelf bolted to the wall. When she sells, which is TRUE?",
+      "choices": {
+        "A": "Both the tomatoes and the bookshelf are personal property she can remove",
+        "B": "The bookshelf is a fixture that stays; annual crops (emblements) she planted may be hers to harvest",
+        "C": "Both stay as real property",
+        "D": "Both go with her as personal property"
+      },
+      "answer": "B",
+      "explanation": "A bolted-in bookshelf is annexed → **fixture** → real property that conveys. Annual cultivated crops are **emblements**, treated as the grower's personal property.",
+      "choiceNotes": {
+        "A": "A is wrong — the bolted bookshelf clearly became a fixture (method of attachment).",
+        "C": "C is wrong — emblements doctrine protects a cultivator's right to the crop she planted.",
+        "D": "D is wrong — the affixed bookshelf conveys with the home."
+      }
+    },
+    {
+      "id": "q004",
+      "number": 4,
+      "portion": "NATIONAL",
+      "topic": "Property, Estates & Bundle of Rights",
+      "question": "Which legal test is used to decide whether an item is a fixture (real property) or personal property?",
+      "choices": {
+        "A": "DUST",
+        "B": "PITT",
+        "C": "MARIA",
+        "D": "PETE"
+      },
+      "answer": "C",
+      "explanation": "**MARIA** = **M**ethod of attachment, **A**daptability, **R**elationship of the parties, **I**ntention, **A**greement.",
+      "choiceNotes": {
+        "A": "A is wrong — **DUST** (Demand, Utility, Scarcity, Transferability) tests *value*.",
+        "B": "B is wrong — **PITT** are the four unities of *joint tenancy*.",
+        "D": "D is wrong — **PETE** are the four *government powers*."
+      }
+    },
+    {
+      "id": "q005",
+      "number": 5,
+      "portion": "NATIONAL",
+      "topic": "Property, Estates & Bundle of Rights",
+      "question": "The highest and most complete form of ownership, with no time limit and full bundle of rights, is:",
+      "choices": {
+        "A": "Life estate",
+        "B": "Fee simple absolute",
+        "C": "Leasehold estate",
+        "D": "Fee simple defeasible"
+      },
+      "answer": "B",
+      "explanation": "**Fee simple absolute** is the greatest estate — perpetual, inheritable, unconditional.",
+      "choiceNotes": {
+        "A": "A is wrong — a **life estate** ends at a person's death; it's not perpetual.",
+        "C": "C is wrong — a **leasehold** is a *less-than-freehold* possessory interest, not ownership.",
+        "D": "D is wrong — **fee simple defeasible** is ownership subject to a condition that can cut it short (\"as long as...\"). Conditional, so not absolute."
+      }
+    },
+    {
+      "id": "q006",
+      "number": 6,
+      "portion": "NATIONAL",
+      "topic": "Property, Estates & Bundle of Rights",
+      "question": "A grandmother deeds property \"to my son for life, then to my grandson.\" The grandson's future interest is a:",
+      "choices": {
+        "A": "Reversion",
+        "B": "Remainder",
+        "C": "Leasehold",
+        "D": "Defeasance"
+      },
+      "answer": "B",
+      "explanation": "A named third party who takes after a life estate ends holds a **remainder**.",
+      "choiceNotes": {
+        "A": "A is wrong — a **reversion** is when the property returns to the *original grantor* (or heirs), not a named third party.",
+        "C": "C is wrong — a leasehold is a rental interest, unrelated.",
+        "D": "D is wrong — **defeasance** relates to clearing a mortgage lien on payoff, not future estates."
+      }
+    },
+    {
+      "id": "q007",
+      "number": 7,
+      "portion": "NATIONAL",
+      "topic": "Property, Estates & Bundle of Rights",
+      "question": "Two unmarried business partners take title with the right of survivorship. One dies. His interest:",
+      "choices": {
+        "A": "Passes to his heirs by will",
+        "B": "Passes automatically to the surviving co-owner",
+        "C": "Reverts to the state",
+        "D": "Is sold to pay his estate's debts before transfer"
+      },
+      "answer": "B",
+      "explanation": "Right of survivorship is the hallmark of **joint tenancy** — the decedent's share vests instantly in the survivor, bypassing probate.",
+      "choiceNotes": {
+        "A": "A is wrong — that's **tenancy in common**, where the share is inheritable. The stem specifies survivorship.",
+        "C": "C is wrong — escheat requires no surviving owner/heirs; here a co-owner survives.",
+        "D": "D is wrong — survivorship passes the interest outside the probate/creditor process for that interest."
+      }
+    },
+    {
+      "id": "q008",
+      "number": 8,
+      "portion": "NATIONAL",
+      "topic": "Property, Estates & Bundle of Rights",
+      "question": "The four unities required to create a joint tenancy are remembered as:",
+      "choices": {
+        "A": "DUST",
+        "B": "MARIA",
+        "C": "PITT",
+        "D": "PETE"
+      },
+      "answer": "C",
+      "explanation": "**PITT** = **P**ossession, **I**nterest, **T**ime, **T**itle — all four must be present and equal.",
+      "choiceNotes": {
+        "A": "A, B, D are wrong — those mnemonics cover value, fixtures, and government powers respectively.",
+        "B": "A, B, D are wrong — those mnemonics cover value, fixtures, and government powers respectively.",
+        "D": "A, B, D are wrong — those mnemonics cover value, fixtures, and government powers respectively."
+      }
+    },
+    {
+      "id": "q009",
+      "number": 9,
+      "portion": "NATIONAL",
+      "topic": "Property, Estates & Bundle of Rights",
+      "question": "A form of co-ownership available only to a legally married couple, with survivorship and protection from one spouse's individual creditors, is:",
+      "choices": {
+        "A": "Tenancy in common",
+        "B": "Joint tenancy",
+        "C": "Tenancy by the entirety",
+        "D": "Ownership in severalty"
+      },
+      "answer": "C",
+      "explanation": "**Tenancy by the entirety** is the marital form with survivorship and creditor protections (in states that recognize it).",
+      "choiceNotes": {
+        "A": "A is wrong — tenancy in common has no survivorship and isn't marriage-specific.",
+        "B": "B is wrong — joint tenancy has survivorship but isn't limited to spouses and lacks the entirety's marital creditor shield.",
+        "D": "D is wrong — **severalty** is ownership by *one* person alone; the word tricks people (it sounds like \"several\")."
+      }
+    },
+    {
+      "id": "q010",
+      "number": 10,
+      "portion": "NATIONAL",
+      "topic": "Property, Estates & Bundle of Rights",
+      "question": "Ownership \"in severalty\" means the property is owned by:",
+      "choices": {
+        "A": "Several people together",
+        "B": "A married couple",
+        "C": "One individual or entity alone",
+        "D": "A corporation and its shareholders jointly"
+      },
+      "answer": "C",
+      "explanation": "Despite the name, **severalty** = sole ownership (the owner is \"severed\" from all others).",
+      "choiceNotes": {
+        "A": "A is wrong — this is the classic trap; \"several\" misleads. Multiple owners = co-ownership, not severalty.",
+        "B": "B is wrong — a couple would be tenancy by the entirety or joint tenancy.",
+        "D": "D is wrong — that's a form of co-ownership, not severalty."
+      }
+    },
+    {
+      "id": "q011",
+      "number": 11,
+      "portion": "NATIONAL",
+      "topic": "Property, Estates & Bundle of Rights",
+      "question": "A condominium unit owner owns their individual unit plus:",
+      "choices": {
+        "A": "A leasehold interest in the common areas",
+        "B": "An undivided percentage interest in the common elements",
+        "C": "Shares of stock in a corporation that owns the building",
+        "D": "Nothing beyond the unit's interior air space"
+      },
+      "answer": "B",
+      "explanation": "Condo owners hold fee title to their unit *and* an **undivided percentage interest** in common elements (pool, halls, grounds).",
+      "choiceNotes": {
+        "A": "A is wrong — common areas are owned, not leased, by condo owners.",
+        "C": "C is wrong — that describes a **cooperative**, where residents own corporate shares and hold a proprietary lease.",
+        "D": "D is wrong — ownership extends to the common-element interest, not just interior air."
+      }
+    },
+    {
+      "id": "q012",
+      "number": 12,
+      "portion": "NATIONAL",
+      "topic": "Property, Estates & Bundle of Rights",
+      "question": "In a cooperative, the resident:",
+      "choices": {
+        "A": "Holds fee simple title to their unit",
+        "B": "Owns shares in the corporation that owns the building and holds a proprietary lease",
+        "C": "Owns an undivided interest in common elements",
+        "D": "Rents month-to-month from a landlord"
+      },
+      "answer": "B",
+      "explanation": "A co-op resident owns **stock** in the owning corporation and receives a **proprietary lease** to occupy a unit.",
+      "choiceNotes": {
+        "A": "A and C are wrong — those describe **condominium** ownership (fee title + common-element interest).",
+        "C": "A and C are wrong — those describe **condominium** ownership (fee title + common-element interest).",
+        "D": "D is wrong — a proprietary lease from ownership shares is not ordinary month-to-month tenancy."
+      }
+    },
+    {
+      "id": "q013",
+      "number": 13,
+      "portion": "NATIONAL",
+      "topic": "Property, Estates & Bundle of Rights",
+      "question": "Personal property that is used to run a business and attached to leased commercial space is called a:",
+      "choices": {
+        "A": "Fixture that must remain",
+        "B": "Trade fixture the tenant may remove before lease-end",
+        "C": "Emblement",
+        "D": "Appurtenance"
+      },
+      "answer": "B",
+      "explanation": "Business equipment a commercial tenant attaches is a **trade fixture** — removable before lease-end, with repair of damage.",
+      "choiceNotes": {
+        "A": "A is wrong — the trade-fixture exception overrides the general fixture rule.",
+        "C": "C is wrong — **emblements** are cultivated crops, not equipment.",
+        "D": "D is wrong — an **appurtenance** is a right that runs *with* the land (like an easement), not removable equipment."
+      }
+    },
+    {
+      "id": "q014",
+      "number": 14,
+      "portion": "NATIONAL",
+      "topic": "Property, Estates & Bundle of Rights",
+      "question": "A tenant leases an apartment for a fixed 12-month term. This leasehold is a(n):",
+      "choices": {
+        "A": "Estate for years",
+        "B": "Periodic tenancy",
+        "C": "Tenancy at will",
+        "D": "Tenancy at sufferance"
+      },
+      "answer": "A",
+      "explanation": "An **estate for years** has a definite start and end date — any fixed term, even a few months, qualifies.",
+      "choiceNotes": {
+        "B": "B is wrong — a **periodic tenancy** renews automatically (month-to-month) with no fixed end.",
+        "C": "C is wrong — **tenancy at will** continues at the mutual pleasure of both parties, terminable by notice.",
+        "D": "D is wrong — **tenancy at sufferance** is a holdover tenant staying *without* permission after a lease ends."
+      }
+    },
+    {
+      "id": "q015",
+      "number": 15,
+      "portion": "NATIONAL",
+      "topic": "Property, Estates & Bundle of Rights",
+      "question": "A tenant stays past lease expiration without the landlord's consent. This is a:",
+      "choices": {
+        "A": "Estate for years",
+        "B": "Periodic tenancy",
+        "C": "Tenancy at sufferance",
+        "D": "Tenancy at will"
+      },
+      "answer": "C",
+      "explanation": "A holdover with no permission is **tenancy at sufferance** — the lowest possessory estate.",
+      "choiceNotes": {
+        "A": "A is wrong — the fixed term already ended.",
+        "B": "B is wrong — periodic tenancy requires the landlord's acceptance of continued rent (consent).",
+        "D": "D is wrong — tenancy at will requires *mutual* consent; here the landlord hasn't consented."
+      }
+    },
+    {
+      "id": "q016",
+      "number": 16,
+      "portion": "NATIONAL",
+      "topic": "Property, Estates & Bundle of Rights",
+      "question": "Which of the following is an example of *personal* property becoming *real* property?",
+      "choices": {
+        "A": "Severance",
+        "B": "Annexation",
+        "C": "Emblements",
+        "D": "Alienation"
+      },
+      "answer": "B",
+      "explanation": "**Annexation** (attachment) converts personal property into a fixture (real property). Example: lumber (personal) built into a deck (real).",
+      "choiceNotes": {
+        "A": "A is wrong — **severance** is the reverse (cutting timber turns real property into personal).",
+        "C": "C is wrong — emblements are crops, a personal-property carve-out.",
+        "D": "D is wrong — **alienation** is the transfer of title, not a change in property character."
+      }
+    },
+    {
+      "id": "q017",
+      "number": 17,
+      "portion": "NATIONAL",
+      "topic": "Encumbrances: Liens, Easements & Encroachments",
+      "question": "An encumbrance is best defined as:",
+      "choices": {
+        "A": "A guarantee of clear title",
+        "B": "Any claim, right, or interest held by a party other than the owner that limits the owner's rights",
+        "C": "A transfer of ownership",
+        "D": "A type of deed"
+      },
+      "answer": "B",
+      "explanation": "An **encumbrance** limits use or transfer — it \"burdens\" the title.",
+      "choiceNotes": {
+        "A": "A is wrong — it's the opposite; encumbrances *cloud* title.",
+        "C": "C is wrong — encumbrances don't transfer ownership; they attach to it.",
+        "D": "D is wrong — a deed conveys title; it isn't an encumbrance."
+      }
+    },
+    {
+      "id": "q018",
+      "number": 18,
+      "portion": "NATIONAL",
+      "topic": "Encumbrances: Liens, Easements & Encroachments",
+      "question": "Which is an encumbrance but NOT a lien?",
+      "choices": {
+        "A": "A mortgage",
+        "B": "A property tax lien",
+        "C": "An easement",
+        "D": "A mechanic's lien"
+      },
+      "answer": "C",
+      "explanation": "All liens are encumbrances, but not all encumbrances are liens. An **easement** limits use without being a financial claim.",
+      "choiceNotes": {
+        "A": "A, B, D are wrong — mortgages, tax liens, and mechanic's liens are all *financial* claims = liens.",
+        "B": "A, B, D are wrong — mortgages, tax liens, and mechanic's liens are all *financial* claims = liens.",
+        "D": "A, B, D are wrong — mortgages, tax liens, and mechanic's liens are all *financial* claims = liens.",
+        "C": "C is correct — an easement is a non-financial encumbrance. Remember: liens = money owed; easements/restrictions/encroachments = use limits."
+      }
+    },
+    {
+      "id": "q019",
+      "number": 19,
+      "portion": "NATIONAL",
+      "topic": "Encumbrances: Liens, Easements & Encroachments",
+      "question": "A right to use another's land that benefits an adjacent parcel and transfers with the land is a(n):",
+      "choices": {
+        "A": "Easement in gross",
+        "B": "Appurtenant easement",
+        "C": "License",
+        "D": "Encroachment"
+      },
+      "answer": "B",
+      "explanation": "An **appurtenant easement** involves a dominant estate (benefited) and a servient estate (burdened); it runs with the land.",
+      "choiceNotes": {
+        "A": "A is wrong — an **easement in gross** benefits a person or entity (like a utility), not a neighboring parcel.",
+        "C": "C is wrong — a **license** is revocable personal permission that doesn't run with the land.",
+        "D": "D is wrong — an **encroachment** is an unauthorized physical intrusion, not a granted right."
+      }
+    },
+    {
+      "id": "q020",
+      "number": 20,
+      "portion": "NATIONAL",
+      "topic": "Encumbrances: Liens, Easements & Encroachments",
+      "question": "A utility company's right to run power lines across many owners' parcels is an example of a(n):",
+      "choices": {
+        "A": "Appurtenant easement",
+        "B": "Easement in gross",
+        "C": "Deed restriction",
+        "D": "Encroachment"
+      },
+      "answer": "B",
+      "explanation": "A commercial **easement in gross** benefits an entity (the utility), with no dominant estate.",
+      "choiceNotes": {
+        "A": "A is wrong — appurtenant easements benefit a neighboring parcel, not a company generally.",
+        "C": "C is wrong — a deed restriction is a private limit on use, not a use-right granted to a utility.",
+        "D": "D is wrong — an encroachment is an unpermitted intrusion, not an authorized utility easement."
+      }
+    },
+    {
+      "id": "q021",
+      "number": 21,
+      "portion": "NATIONAL",
+      "topic": "Encumbrances: Liens, Easements & Encroachments",
+      "question": "In an appurtenant easement, the parcel that receives the benefit is the:",
+      "choices": {
+        "A": "Servient estate",
+        "B": "Dominant estate",
+        "C": "Leasehold estate",
+        "D": "Defeasible estate"
+      },
+      "answer": "B",
+      "explanation": "The **dominant estate** benefits; the **servient estate** is burdened. Dominant = \"dominates/benefits.\"",
+      "choiceNotes": {
+        "A": "A is wrong — the servient estate is the one *burdened* by the easement.",
+        "C": "C and D are wrong — those are unrelated estate types.",
+        "D": "C and D are wrong — those are unrelated estate types."
+      }
+    },
+    {
+      "id": "q022",
+      "number": 22,
+      "portion": "NATIONAL",
+      "topic": "Encumbrances: Liens, Easements & Encroachments",
+      "question": "A neighbor's fence is built two feet over the property line onto the adjoining lot. This is a(n):",
+      "choices": {
+        "A": "Easement",
+        "B": "License",
+        "C": "Encroachment",
+        "D": "Deed restriction"
+      },
+      "answer": "C",
+      "explanation": "A physical intrusion onto another's land is an **encroachment**, usually revealed by a **survey**.",
+      "choiceNotes": {
+        "A": "A is wrong — an easement is a *granted* right; the fence has no grant.",
+        "B": "B is wrong — a license is permission; nothing was permitted here.",
+        "D": "D is wrong — a deed restriction limits use by private agreement, not a physical trespass."
+      }
+    },
+    {
+      "id": "q023",
+      "number": 23,
+      "portion": "NATIONAL",
+      "topic": "Encumbrances: Liens, Easements & Encroachments",
+      "question": "A contractor remodels a kitchen and isn't paid. The claim they file against the property is a:",
+      "choices": {
+        "A": "Mechanic's lien",
+        "B": "Judgment lien",
+        "C": "Tax lien",
+        "D": "Mortgage lien"
+      },
+      "answer": "A",
+      "explanation": "Unpaid contractors/suppliers file a **mechanic's lien** (a specific, involuntary lien) against the improved property.",
+      "choiceNotes": {
+        "B": "B is wrong — a **judgment lien** comes from a court money judgment and is *general* (attaches to all the debtor's property).",
+        "C": "C is wrong — a **tax lien** is for unpaid taxes.",
+        "D": "D is wrong — a **mortgage lien** is voluntary, created when the owner borrows."
+      }
+    },
+    {
+      "id": "q024",
+      "number": 24,
+      "portion": "NATIONAL",
+      "topic": "Encumbrances: Liens, Easements & Encroachments",
+      "question": "Which pairing is correct?",
+      "choices": {
+        "A": "Mortgage lien = involuntary, general",
+        "B": "Property tax lien = voluntary, specific",
+        "C": "Mortgage lien = voluntary, specific",
+        "D": "Judgment lien = voluntary, specific"
+      },
+      "answer": "C",
+      "explanation": "A **mortgage** is created by the owner's choice (voluntary) and attaches to one property (specific).",
+      "choiceNotes": {
+        "A": "A is wrong — a mortgage is *voluntary*, not involuntary.",
+        "B": "B is wrong — a tax lien is *involuntary*.",
+        "D": "D is wrong — a judgment lien is *involuntary* and *general*."
+      }
+    },
+    {
+      "id": "q025",
+      "number": 25,
+      "portion": "NATIONAL",
+      "topic": "Encumbrances: Liens, Easements & Encroachments",
+      "question": "Generally, lien priority is determined by:",
+      "choices": {
+        "A": "The dollar amount of the lien",
+        "B": "The date each lien was recorded (\"first in time, first in right\"), with certain tax liens taking priority",
+        "C": "Alphabetical order of the lienholders",
+        "D": "The type of deed used"
+      },
+      "answer": "B",
+      "explanation": "Priority usually follows **recording date** — earlier recorded liens are paid first — though **property tax liens** typically jump ahead of all others.",
+      "choiceNotes": {
+        "A": "A is wrong — size doesn't set priority.",
+        "C": "C is wrong — invented rule.",
+        "D": "D is wrong — deed type is unrelated to lien priority."
+      }
+    },
+    {
+      "id": "q026",
+      "number": 26,
+      "portion": "NATIONAL",
+      "topic": "Encumbrances: Liens, Easements & Encroachments",
+      "question": "A private restriction in a deed limiting how an owner may use the property (e.g., no fences over 4 feet) is a:",
+      "choices": {
+        "A": "Zoning ordinance",
+        "B": "Deed restriction / restrictive covenant",
+        "C": "Easement",
+        "D": "Lien"
+      },
+      "answer": "B",
+      "explanation": "**Deed restrictions (restrictive covenants / CC&Rs)** are *private* controls on use, enforced by other owners or an HOA.",
+      "choiceNotes": {
+        "A": "A is wrong — zoning is a *government* control, not a private deed term.",
+        "C": "C is wrong — an easement grants a use-right; a restriction limits use.",
+        "D": "D is wrong — a lien is a financial claim."
+      }
+    },
+    {
+      "id": "q027",
+      "number": 27,
+      "portion": "NATIONAL",
+      "topic": "Encumbrances: Liens, Easements & Encroachments",
+      "question": "When private deed restrictions conflict with public zoning, which controls?",
+      "choices": {
+        "A": "Whichever was created first",
+        "B": "The more restrictive of the two",
+        "C": "Zoning always overrides deed restrictions",
+        "D": "Deed restrictions always override zoning"
+      },
+      "answer": "B",
+      "explanation": "When they conflict, the owner must obey the **stricter** requirement.",
+      "choiceNotes": {
+        "A": "A is wrong — timing doesn't decide; the stricter rule governs.",
+        "C": "C and D are wrong — neither automatically \"always\" wins; the more restrictive standard applies.",
+        "D": "C and D are wrong — neither automatically \"always\" wins; the more restrictive standard applies."
+      }
+    },
+    {
+      "id": "q028",
+      "number": 28,
+      "portion": "NATIONAL",
+      "topic": "Encumbrances: Liens, Easements & Encroachments",
+      "question": "A revocable, non-transferable permission to use another's land (e.g., letting a neighbor park temporarily) is a:",
+      "choices": {
+        "A": "Easement appurtenant",
+        "B": "License",
+        "C": "Profit",
+        "D": "Encroachment"
+      },
+      "answer": "B",
+      "explanation": "A **license** is temporary, personal, revocable permission that does not run with the land.",
+      "choiceNotes": {
+        "A": "A is wrong — an easement is a durable property interest that transfers.",
+        "C": "C is wrong — a **profit** (profit à prendre) is a right to *remove* resources (timber, minerals).",
+        "D": "D is wrong — an encroachment is unpermitted; a license is permitted."
+      }
+    },
+    {
+      "id": "q029",
+      "number": 29,
+      "portion": "NATIONAL",
+      "topic": "Legal Descriptions",
+      "question": "Which legal description method uses directions, distances, and monuments starting and returning to a point of beginning?",
+      "choices": {
+        "A": "16",
+        "B": "36",
+        "C": "640",
+        "D": "6"
+      },
+      "answer": "B",
+      "explanation": "A **township is 6 miles × 6 miles = 36 sections**.",
+      "choiceNotes": {
+        "A": "A is wrong — **lot and block** references a recorded subdivision plat map. A is wrong — 16 is unrelated.",
+        "C": "C is wrong — the **rectangular survey** uses townships, ranges, and sections. C is wrong — **640** is the number of *acres in one section*, not sections in a township.",
+        "D": "D is wrong — a street address is never a legal description. D is wrong — 6 is the number of miles on a township's side, not sections."
+      }
+    },
+    {
+      "id": "q030",
+      "number": 30,
+      "portion": "NATIONAL",
+      "topic": "Legal Descriptions",
+      "question": "One section in the rectangular survey system equals:",
+      "choices": {
+        "A": "1 acre",
+        "B": "640 acres (one square mile)",
+        "C": "43,560 acres",
+        "D": "36 acres"
+      },
+      "answer": "B",
+      "explanation": "A **section = 1 square mile = 640 acres**.",
+      "choiceNotes": {
+        "A": "A is wrong — one *acre* = 43,560 sq ft, not a section.",
+        "C": "C is wrong — 43,560 is *square feet per acre*, not acres.",
+        "D": "D is wrong — 36 is sections per township."
+      }
+    },
+    {
+      "id": "q031",
+      "number": 31,
+      "portion": "NATIONAL",
+      "topic": "Legal Descriptions",
+      "question": "A developer records a plat dividing land into numbered parcels; deeds then reference \"Lot 12, Block B.\" This is the:",
+      "choices": {
+        "A": "Metes and bounds system",
+        "B": "Lot and block (recorded plat) system",
+        "C": "Government survey system",
+        "D": "Monument system"
+      },
+      "answer": "B",
+      "explanation": "**Lot and block** references a recorded subdivision map — common for developed residential parcels.",
+      "choiceNotes": {
+        "A": "A is wrong — metes and bounds uses directions/distances, not plat lot numbers.",
+        "C": "C is wrong — the government survey uses townships/ranges/sections.",
+        "D": "D is wrong — the monument method relies on physical markers (a subset technique), not recorded lot numbers."
+      }
+    },
+    {
+      "id": "q032",
+      "number": 32,
+      "portion": "NATIONAL",
+      "topic": "Legal Descriptions",
+      "question": "How many square feet are in one acre? (Memorize — not provided at the test center.)",
+      "choices": {
+        "A": "5,280",
+        "B": "43,560",
+        "C": "640",
+        "D": "1,000"
+      },
+      "answer": "B",
+      "explanation": "**1 acre = 43,560 square feet.**",
+      "choiceNotes": {
+        "A": "A is wrong — 5,280 is **feet per mile**.",
+        "C": "C is wrong — 640 is **acres per section**.",
+        "D": "D is wrong — arbitrary distractor."
+      }
+    },
+    {
+      "id": "q033",
+      "number": 33,
+      "portion": "NATIONAL",
+      "topic": "Land Use Controls & Government Powers",
+      "question": "The four government powers over private land are remembered as PETE. What does PETE stand for?",
+      "choices": {
+        "A": "Possession, Enjoyment, Transfer, Exclusion",
+        "B": "Police power, Eminent domain, Taxation, Escheat",
+        "C": "Permits, Easements, Titles, Estates",
+        "D": "Property, Estates, Taxes, Encumbrances"
+      },
+      "answer": "B",
+      "explanation": "**PETE** = **P**olice power, **E**minent domain, **T**axation, **E**scheat.",
+      "choiceNotes": {
+        "A": "A is wrong — those are ownership rights (bundle of rights), not government powers.",
+        "C": "C and D are wrong — invented expansions.",
+        "D": "C and D are wrong — invented expansions."
+      }
+    },
+    {
+      "id": "q034",
+      "number": 34,
+      "portion": "NATIONAL",
+      "topic": "Land Use Controls & Government Powers",
+      "question": "Zoning ordinances and building codes are an exercise of which government power?",
+      "choices": {
+        "A": "Eminent domain",
+        "B": "Police power",
+        "C": "Escheat",
+        "D": "Taxation"
+      },
+      "answer": "B",
+      "explanation": "**Police power** lets government regulate land use for public health, safety, and welfare — zoning, codes, setbacks.",
+      "choiceNotes": {
+        "A": "A is wrong — eminent domain *takes* property with compensation; zoning only regulates.",
+        "C": "C is wrong — escheat handles property with no heirs.",
+        "D": "D is wrong — taxation raises revenue; it isn't the land-use regulation power."
+      }
+    },
+    {
+      "id": "q035",
+      "number": 35,
+      "portion": "NATIONAL",
+      "topic": "Land Use Controls & Government Powers",
+      "question": "The government takes private land to build a highway, paying the owner fair market value. This power is:",
+      "choices": {
+        "A": "Escheat",
+        "B": "Police power",
+        "C": "Eminent domain",
+        "D": "Adverse possession"
+      },
+      "answer": "C",
+      "explanation": "**Eminent domain** is the power to take private property for public use; the process is **condemnation**, and **just compensation** is required.",
+      "choiceNotes": {
+        "A": "A is wrong — escheat is for ownerless/heirless property, no compensation.",
+        "B": "B is wrong — police power regulates but doesn't take title.",
+        "D": "D is wrong — adverse possession is a private claimant taking title through use, not a government taking."
+      }
+    },
+    {
+      "id": "q036",
+      "number": 36,
+      "portion": "NATIONAL",
+      "topic": "Land Use Controls & Government Powers",
+      "question": "A property owner believes a government action has effectively taken their property without paying. They may sue via:",
+      "choices": {
+        "A": "Inverse condemnation",
+        "B": "Escheat",
+        "C": "A quitclaim deed",
+        "D": "Novation"
+      },
+      "answer": "A",
+      "explanation": "**Inverse condemnation** is the owner's suit to force compensation when government has taken/damaged property without formal condemnation.",
+      "choiceNotes": {
+        "B": "B is wrong — escheat is unrelated (no heirs).",
+        "C": "C is wrong — a quitclaim deed transfers whatever interest one has; it's not a remedy.",
+        "D": "D is wrong — novation swaps contract parties."
+      }
+    },
+    {
+      "id": "q037",
+      "number": 37,
+      "portion": "NATIONAL",
+      "topic": "Land Use Controls & Government Powers",
+      "question": "A use that was lawful before a zoning change and is allowed to continue afterward is called:",
+      "choices": {
+        "A": "A variance",
+        "B": "A special use permit",
+        "C": "A nonconforming use",
+        "D": "Spot zoning"
+      },
+      "answer": "C",
+      "explanation": "A **nonconforming use** (\"grandfathered\") predates the new zoning and is permitted to continue.",
+      "choiceNotes": {
+        "A": "A is wrong — a variance grants a *new* deviation for hardship.",
+        "B": "B is wrong — a special use permit allows a conditionally listed use.",
+        "D": "D is wrong — **spot zoning** is rezoning a single parcel inconsistently with the area (often improper)."
+      }
+    },
+    {
+      "id": "q038",
+      "number": 38,
+      "portion": "NATIONAL",
+      "topic": "Land Use Controls & Government Powers",
+      "question": "A church wants to operate in a residential zone where the ordinance lists churches as conditionally allowed. The church needs a:",
+      "choices": {
+        "A": "Variance",
+        "B": "Special (conditional) use permit",
+        "C": "Nonconforming use certificate",
+        "D": "Building permit only"
+      },
+      "answer": "B",
+      "explanation": "A use the ordinance already contemplates as conditionally acceptable requires a **special/conditional use permit**.",
+      "choiceNotes": {
+        "A": "A is wrong — a variance is for hardship deviations, not listed conditional uses.",
+        "C": "C is wrong — nonconforming use protects a *pre-existing* use, not a new one.",
+        "D": "D is wrong — a building permit alone doesn't authorize the special use."
+      }
+    },
+    {
+      "id": "q039",
+      "number": 39,
+      "portion": "NATIONAL",
+      "topic": "Land Use Controls & Government Powers",
+      "question": "A comprehensive/master plan is best described as:",
+      "choices": {
+        "A": "A deed restriction",
+        "B": "A long-range government plan (often 10–20 years) guiding an area's growth and development",
+        "C": "A private developer's marketing plan",
+        "D": "A property's legal description"
+      },
+      "answer": "B",
+      "explanation": "The **master (comprehensive) plan** is a local government's long-term development blueprint that zoning implements.",
+      "choiceNotes": {
+        "A": "A is wrong — a deed restriction is a private use limit.",
+        "C": "C is wrong — it's a government plan, not marketing.",
+        "D": "D is wrong — it's not a legal description."
+      }
+    },
+    {
+      "id": "q040",
+      "number": 40,
+      "portion": "NATIONAL",
+      "topic": "Land Use Controls & Government Powers",
+      "question": "Which environmental hazard requires federal disclosure specifically for housing built before 1978?",
+      "choices": {
+        "A": "Radon",
+        "B": "Mold",
+        "C": "Lead-based paint",
+        "D": "Asbestos"
+      },
+      "answer": "C",
+      "explanation": "The federal lead-based paint rule targets **pre-1978** housing: disclose known hazards, give the EPA pamphlet, allow a 10-day test window.",
+      "choiceNotes": {
+        "A": "A, B, D are wrong — radon, mold, and asbestos are real hazards but lack the specific *pre-1978 federal disclosure* mandate tied to this question.",
+        "B": "A, B, D are wrong — radon, mold, and asbestos are real hazards but lack the specific *pre-1978 federal disclosure* mandate tied to this question.",
+        "D": "A, B, D are wrong — radon, mold, and asbestos are real hazards but lack the specific *pre-1978 federal disclosure* mandate tied to this question."
+      }
+    },
+    {
+      "id": "q041",
+      "number": 41,
+      "portion": "NATIONAL",
+      "topic": "Land Use Controls & Government Powers",
+      "question": "Under CERCLA (Superfund), liability for hazardous-waste cleanup is:",
+      "choices": {
+        "A": "Limited to the party that caused the contamination",
+        "B": "Strict, joint-and-several, and retroactive — reaching current and prior owners",
+        "C": "Capped at three prior owners",
+        "D": "Waived for any buyer"
+      },
+      "answer": "B",
+      "explanation": "CERCLA imposes **strict, joint-and-several, retroactive** liability; the later **SARA** amendment created an innocent-landowner defense.",
+      "choiceNotes": {
+        "A": "A is wrong — you needn't be the polluter (strict liability).",
+        "C": "C is wrong — no three-owner cap exists.",
+        "D": "D is wrong — buyers aren't automatically excused; they must qualify for the innocent-landowner defense."
+      }
+    },
+    {
+      "id": "q042",
+      "number": 42,
+      "portion": "NATIONAL",
+      "topic": "Land Use Controls & Government Powers",
+      "question": "Radon is:",
+      "choices": {
+        "A": "A visible black mold",
+        "B": "An odorless, colorless radioactive gas from natural soil decay that can accumulate indoors",
+        "C": "A liquid contaminant in old plumbing",
+        "D": "A fiber used in insulation"
+      },
+      "answer": "B",
+      "explanation": "**Radon** is an invisible radioactive gas rising from the ground; long exposure raises lung-cancer risk.",
+      "choiceNotes": {
+        "A": "A is wrong — that's mold.",
+        "C": "C is wrong — radon is a gas, not a liquid.",
+        "D": "D is wrong — that describes asbestos."
+      }
+    },
+    {
+      "id": "q043",
+      "number": 43,
+      "portion": "NATIONAL",
+      "topic": "Valuation & Appraisal",
+      "question": "The four characteristics that create value are remembered as DUST:",
+      "choices": {
+        "A": "Demand, Utility, Scarcity, Transferability",
+        "B": "Depreciation, Use, Situs, Title",
+        "C": "Demand, Use, Supply, Transfer",
+        "D": "Density, Utility, Scarcity, Trade"
+      },
+      "answer": "A",
+      "explanation": "**DUST** = **D**emand, **U**tility, **S**carcity, **T**ransferability. All four must be present for value.",
+      "choiceNotes": {
+        "B": "B, C, D are wrong — plausible-looking but incorrect expansions. Lock in the exact words.",
+        "C": "B, C, D are wrong — plausible-looking but incorrect expansions. Lock in the exact words.",
+        "D": "B, C, D are wrong — plausible-looking but incorrect expansions. Lock in the exact words."
+      }
+    },
+    {
+      "id": "q044",
+      "number": 44,
+      "portion": "NATIONAL",
+      "topic": "Valuation & Appraisal",
+      "question": "The difference between market value and market price is:",
+      "choices": {
+        "A": "There is none; they are identical",
+        "B": "Market value is the most probable price a willing buyer/seller would agree to; market price is what a property actually sold for",
+        "C": "Market price is always higher than market value",
+        "D": "Market value is set by the government"
+      },
+      "answer": "B",
+      "explanation": "**Value** = estimated worth under normal conditions; **price** = the actual amount paid (which can differ from value due to motivation, urgency, etc.).",
+      "choiceNotes": {
+        "A": "A is wrong — they frequently diverge.",
+        "C": "C is wrong — price can be above *or* below value.",
+        "D": "D is wrong — market value is estimated by the market/appraisers, not set by government."
+      }
+    },
+    {
+      "id": "q045",
+      "number": 45,
+      "portion": "NATIONAL",
+      "topic": "Valuation & Appraisal",
+      "question": "The three approaches to value an appraiser may use are:",
+      "choices": {
+        "A": "Cost, sales comparison, and income",
+        "B": "Assessed, appraised, and insured",
+        "C": "Gross, net, and percentage",
+        "D": "Market, retail, and wholesale"
+      },
+      "answer": "A",
+      "explanation": "The three approaches: **sales comparison**, **cost**, and **income**.",
+      "choiceNotes": {
+        "B": "B is wrong — those are types of value, not approaches.",
+        "C": "C is wrong — those are lease types.",
+        "D": "D is wrong — invented."
+      }
+    },
+    {
+      "id": "q046",
+      "number": 46,
+      "portion": "NATIONAL",
+      "topic": "Valuation & Appraisal",
+      "question": "For a single-family residence, which approach is usually weighted most heavily?",
+      "choices": {
+        "A": "Cost approach",
+        "B": "Income approach",
+        "C": "Sales comparison approach",
+        "D": "Gross rent multiplier"
+      },
+      "answer": "C",
+      "explanation": "Homes have many comparable sales, so the **sales comparison approach** is most reliable for residential value.",
+      "choiceNotes": {
+        "A": "A is wrong — cost approach fits new or special-purpose property.",
+        "B": "B is wrong — income approach fits income-producing property.",
+        "D": "D is wrong — GRM is a rough income shortcut, not the primary residential method."
+      }
+    },
+    {
+      "id": "q047",
+      "number": 47,
+      "portion": "NATIONAL",
+      "topic": "Valuation & Appraisal",
+      "question": "When adjusting for a comparable that is *inferior* to the subject (lacks a feature the subject has), the appraiser:",
+      "choices": {
+        "A": "Adds value to the comparable",
+        "B": "Subtracts value from the comparable",
+        "C": "Adds value to the subject",
+        "D": "Subtracts value from the subject"
+      },
+      "answer": "A",
+      "explanation": "Never adjust the subject. If the **comp is inferior**, **add** to the comp to bring it up to the subject.",
+      "choiceNotes": {
+        "B": "B is wrong — subtracting is for a *superior* comp (CBS: Comp Better → Subtract).",
+        "C": "C and D are wrong — you never adjust the subject property.",
+        "D": "C and D are wrong — you never adjust the subject property."
+      }
+    },
+    {
+      "id": "q048",
+      "number": 48,
+      "portion": "NATIONAL",
+      "topic": "Valuation & Appraisal",
+      "question": "The cost approach is most appropriate for:",
+      "choices": {
+        "A": "A tract home with dozens of comparable sales",
+        "B": "A special-purpose property such as a church or school",
+        "C": "An apartment building bought for income",
+        "D": "A vacant lot"
+      },
+      "answer": "B",
+      "explanation": "**Special-purpose** buildings rarely sell and produce no income, so **cost approach** (replacement cost − depreciation + land) fits best.",
+      "choiceNotes": {
+        "A": "A is wrong — sales comparison is better where comps abound.",
+        "C": "C is wrong — income approach fits income property.",
+        "D": "D is wrong — vacant land is valued by sales comparison, not cost."
+      }
+    },
+    {
+      "id": "q049",
+      "number": 49,
+      "portion": "NATIONAL",
+      "topic": "Valuation & Appraisal",
+      "question": "In the cost approach, the difference between reproduction cost and replacement cost is:",
+      "choices": {
+        "A": "They are the same",
+        "B": "Reproduction is an exact duplicate; replacement is a functional equivalent with modern materials",
+        "C": "Replacement is an exact duplicate; reproduction is a substitute",
+        "D": "Reproduction includes land; replacement excludes it"
+      },
+      "answer": "B",
+      "explanation": "**Reproduction** = exact replica (same design/materials). **Replacement** = equivalent utility using current materials/standards.",
+      "choiceNotes": {
+        "A": "A is wrong — they differ.",
+        "C": "C is wrong — the definitions are reversed.",
+        "D": "D is wrong — land treatment isn't the distinction."
+      }
+    },
+    {
+      "id": "q050",
+      "number": 50,
+      "portion": "NATIONAL",
+      "topic": "Valuation & Appraisal",
+      "question": "The three broad types of depreciation in the cost approach are:",
+      "choices": {
+        "A": "Physical deterioration, functional obsolescence, external (economic) obsolescence",
+        "B": "Seasonal, quarterly, and annual decline",
+        "C": "Tax, market, and cost depreciation",
+        "D": "Wear, tear, and age"
+      },
+      "answer": "A",
+      "explanation": "**Physical deterioration** (wear), **functional obsolescence** (outdated design), and **external/economic obsolescence** (off-site factors) are the three.",
+      "choiceNotes": {
+        "B": "B, C, D are wrong — invented categories designed to sound plausible.",
+        "C": "B, C, D are wrong — invented categories designed to sound plausible.",
+        "D": "B, C, D are wrong — invented categories designed to sound plausible."
+      }
+    },
+    {
+      "id": "q051",
+      "number": 51,
+      "portion": "NATIONAL",
+      "topic": "Valuation & Appraisal",
+      "question": "A busy freeway built next to a quiet home lowers its value. This is:",
+      "choices": {
+        "A": "Physical deterioration",
+        "B": "Functional obsolescence",
+        "C": "External (economic) obsolescence",
+        "D": "Curable depreciation"
+      },
+      "answer": "C",
+      "explanation": "Value loss from **off-site** causes the owner can't fix is **external/economic obsolescence** (also \"incurable\" by nature).",
+      "choiceNotes": {
+        "A": "A is wrong — physical deterioration is on-site wear.",
+        "B": "B is wrong — functional obsolescence is an on-site design defect (e.g., a bedroom only reachable through another).",
+        "D": "D is wrong — external factors are typically *incurable* by the owner."
+      }
+    },
+    {
+      "id": "q052",
+      "number": 52,
+      "portion": "NATIONAL",
+      "topic": "Valuation & Appraisal",
+      "question": "The income approach formula for value is:",
+      "choices": {
+        "A": "Value = NOI × Cap Rate",
+        "B": "Value = NOI ÷ Cap Rate",
+        "C": "Value = Cap Rate ÷ NOI",
+        "D": "Value = NOI − Cap Rate"
+      },
+      "answer": "B",
+      "explanation": "**Value = Net Operating Income ÷ Capitalization Rate** (IRV: I ÷ R = V).",
+      "choiceNotes": {
+        "A": "A is wrong — multiplying gives the wrong result; you divide.",
+        "C": "C is wrong — inverted.",
+        "D": "D is wrong — you don't subtract a rate from income."
+      }
+    },
+    {
+      "id": "q053",
+      "number": 53,
+      "portion": "NATIONAL",
+      "topic": "Valuation & Appraisal",
+      "question": "The principle that a buyer won't pay more for a property than an equally desirable substitute is:",
+      "choices": {
+        "A": "Anticipation",
+        "B": "Substitution",
+        "C": "Contribution",
+        "D": "Conformity"
+      },
+      "answer": "B",
+      "explanation": "**Substitution** underlies the sales comparison approach — value is capped by the cost of an equivalent alternative.",
+      "choiceNotes": {
+        "A": "A is wrong — anticipation is about future benefits.",
+        "C": "C is wrong — contribution measures a component's added value.",
+        "D": "D is wrong — conformity is about neighborhood similarity."
+      }
+    },
+    {
+      "id": "q054",
+      "number": 54,
+      "portion": "NATIONAL",
+      "topic": "Valuation & Appraisal",
+      "question": "A modest home located among much larger, more expensive homes tends to be worth more because of the principle of:",
+      "choices": {
+        "A": "Regression",
+        "B": "Progression",
+        "C": "Contribution",
+        "D": "Substitution"
+      },
+      "answer": "B",
+      "explanation": "**Progression** — a lesser property's value is pulled *up* by surrounding higher-value homes.",
+      "choiceNotes": {
+        "A": "A is wrong — **regression** is the reverse: a superior property is pulled *down* by lesser surroundings.",
+        "C": "C is wrong — contribution measures a single feature's added value.",
+        "D": "D is wrong — substitution caps value at an equivalent's cost."
+      }
+    },
+    {
+      "id": "q055",
+      "number": 55,
+      "portion": "NATIONAL",
+      "topic": "Valuation & Appraisal",
+      "question": "The use of a property that produces its greatest value, and is legally permissible, physically possible, and financially feasible, is its:",
+      "choices": {
+        "A": "Highest and best use",
+        "B": "Conforming use",
+        "C": "Speculative use",
+        "D": "Assembled use"
+      },
+      "answer": "A",
+      "explanation": "**Highest and best use** is the legally allowed, physically possible, financially feasible, and maximally productive use.",
+      "choiceNotes": {
+        "B": "B is wrong — conforming use just means it complies with zoning.",
+        "C": "C and D are wrong — not standard value concepts here.",
+        "D": "C and D are wrong — not standard value concepts here."
+      }
+    },
+    {
+      "id": "q056",
+      "number": 56,
+      "portion": "NATIONAL",
+      "topic": "Valuation & Appraisal",
+      "question": "A CMA (Comparative Market Analysis) prepared by a licensee differs from an appraisal because:",
+      "choices": {
+        "A": "A CMA is a formal appraisal",
+        "B": "Only a licensed/certified appraiser may perform an appraisal under USPAP; a CMA is a licensee's pricing estimate",
+        "C": "A CMA is always more accurate",
+        "D": "An appraisal cannot use comparable sales"
+      },
+      "answer": "B",
+      "explanation": "**Appraisals** are performed by licensed/certified appraisers under **USPAP**; a **CMA/BPO** is a broker's estimate, not an appraisal.",
+      "choiceNotes": {
+        "A": "A is wrong — a CMA is expressly *not* an appraisal.",
+        "C": "C is wrong — a CMA isn't inherently more accurate; it's less formal.",
+        "D": "D is wrong — appraisals routinely use comparable sales."
+      }
+    },
+    {
+      "id": "q057",
+      "number": 57,
+      "portion": "NATIONAL",
+      "topic": "Valuation & Appraisal",
+      "question": "The Gross Rent Multiplier (GRM) is calculated as:",
+      "choices": {
+        "A": "Sale price ÷ gross rent",
+        "B": "Gross rent ÷ sale price",
+        "C": "NOI ÷ cap rate",
+        "D": "Cap rate × NOI"
+      },
+      "answer": "A",
+      "explanation": "**GRM = Price ÷ Gross Rent.** Then estimate value by GRM × a subject's rent.",
+      "choiceNotes": {
+        "B": "B is wrong — inverted.",
+        "C": "C is wrong — that's the income-approach value formula.",
+        "D": "D is wrong — not a GRM."
+      }
+    },
+    {
+      "id": "q058",
+      "number": 58,
+      "portion": "NATIONAL",
+      "topic": "Valuation & Appraisal",
+      "question": "The final appraisal step, weighing each approach by reliability to reach one value opinion, is:",
+      "choices": {
+        "A": "Averaging",
+        "B": "Reconciliation",
+        "C": "Assemblage",
+        "D": "Contribution"
+      },
+      "answer": "B",
+      "explanation": "**Reconciliation** applies judgment (not a simple average) to arrive at the final value.",
+      "choiceNotes": {
+        "A": "A is wrong — reconciliation is deliberately *not* averaging.",
+        "C": "C is wrong — assemblage combines parcels.",
+        "D": "D is wrong — contribution is a value principle."
+      }
+    },
+    {
+      "id": "q059",
+      "number": 59,
+      "portion": "NATIONAL",
+      "topic": "Financing Concepts & Instruments",
+      "question": "In a mortgage loan, the borrower is the ______ and the lender is the ______.",
+      "choices": {
+        "A": "Mortgagee; mortgagor",
+        "B": "Mortgagor; mortgagee",
+        "C": "Trustee; trustor",
+        "D": "Grantee; grantor"
+      },
+      "answer": "B",
+      "explanation": "The **mortgagor** (borrower) gives the mortgage to the **mortgagee** (lender). Hook: mortgag-**OR** = b-**or**-rower.",
+      "choiceNotes": {
+        "A": "A is wrong — reversed.",
+        "C": "C is wrong — trustee/trustor terms belong to a deed of trust.",
+        "D": "D is wrong — grantor/grantee are deed terms."
+      }
+    },
+    {
+      "id": "q060",
+      "number": 60,
+      "portion": "NATIONAL",
+      "topic": "Financing Concepts & Instruments",
+      "question": "In a deed of trust, the three parties are:",
+      "choices": {
+        "A": "Buyer, seller, broker",
+        "B": "Trustor (borrower), trustee (neutral third party), beneficiary (lender)",
+        "C": "Mortgagor, mortgagee, appraiser",
+        "D": "Grantor, grantee, escrow"
+      },
+      "answer": "B",
+      "explanation": "A **deed of trust** has the **trustor** (borrower), a **trustee** holding bare title, and the **beneficiary** (lender).",
+      "choiceNotes": {
+        "A": "A, C, D are wrong — none list the correct three-party structure.",
+        "C": "A, C, D are wrong — none list the correct three-party structure.",
+        "D": "A, C, D are wrong — none list the correct three-party structure."
+      }
+    },
+    {
+      "id": "q061",
+      "number": 61,
+      "portion": "NATIONAL",
+      "topic": "Financing Concepts & Instruments",
+      "question": "The document that is the borrower's personal *promise to repay* the debt is the:",
+      "choices": {
+        "A": "Mortgage",
+        "B": "Promissory note",
+        "C": "Deed",
+        "D": "Title"
+      },
+      "answer": "B",
+      "explanation": "The **promissory note** is the promise to repay; the **mortgage/deed of trust** is the security instrument pledging the property.",
+      "choiceNotes": {
+        "A": "A is wrong — the mortgage secures the note; it isn't the promise itself.",
+        "C": "C and D are wrong — deed/title concern ownership, not the debt promise.",
+        "D": "C and D are wrong — deed/title concern ownership, not the debt promise."
+      }
+    },
+    {
+      "id": "q062",
+      "number": 62,
+      "portion": "NATIONAL",
+      "topic": "Financing Concepts & Instruments",
+      "question": "A loan whose payments fully pay off principal and interest by the end of the term is:",
+      "choices": {
+        "A": "A term (straight) loan",
+        "B": "A fully amortized loan",
+        "C": "A balloon loan",
+        "D": "An interest-only loan"
+      },
+      "answer": "B",
+      "explanation": "A **fully amortized** loan retires the balance to zero via level payments of principal + interest.",
+      "choiceNotes": {
+        "A": "A is wrong — a **term/straight** loan pays interest only, with principal due at the end.",
+        "C": "C is wrong — a **balloon** loan leaves a large lump-sum principal payment at the end (partially amortized).",
+        "D": "D is wrong — interest-only doesn't reduce principal during the term."
+      }
+    },
+    {
+      "id": "q063",
+      "number": 63,
+      "portion": "NATIONAL",
+      "topic": "Financing Concepts & Instruments",
+      "question": "A loan with small periodic payments and one large final payment is a:",
+      "choices": {
+        "A": "Fully amortized loan",
+        "B": "Balloon loan",
+        "C": "Fixed-rate loan",
+        "D": "Reverse mortgage"
+      },
+      "answer": "B",
+      "explanation": "A **balloon** loan is partially amortized, ending in a large \"balloon\" payment.",
+      "choiceNotes": {
+        "A": "A is wrong — full amortization ends at zero, no balloon.",
+        "C": "C is wrong — \"fixed-rate\" describes the interest, not the payoff structure.",
+        "D": "D is wrong — a reverse mortgage pays the owner; different concept."
+      }
+    },
+    {
+      "id": "q064",
+      "number": 64,
+      "portion": "NATIONAL",
+      "topic": "Financing Concepts & Instruments",
+      "question": "The clause allowing a lender to demand the entire balance if the borrower defaults is the:",
+      "choices": {
+        "A": "Alienation clause",
+        "B": "Acceleration clause",
+        "C": "Defeasance clause",
+        "D": "Subordination clause"
+      },
+      "answer": "B",
+      "explanation": "The **acceleration clause** lets the lender call the full balance due upon default.",
+      "choiceNotes": {
+        "A": "A is wrong — the **alienation (due-on-sale)** clause triggers on *transfer*, not default.",
+        "C": "C is wrong — **defeasance** releases the lien upon full payoff.",
+        "D": "D is wrong — **subordination** changes lien priority."
+      }
+    },
+    {
+      "id": "q065",
+      "number": 65,
+      "portion": "NATIONAL",
+      "topic": "Financing Concepts & Instruments",
+      "question": "A \"due-on-sale\" clause is also called a(n):",
+      "choices": {
+        "A": "Acceleration clause",
+        "B": "Alienation clause",
+        "C": "Escalation clause",
+        "D": "Habendum clause"
+      },
+      "answer": "B",
+      "explanation": "The **alienation (due-on-sale)** clause requires payoff when the property is transferred, preventing loan assumption without lender consent.",
+      "choiceNotes": {
+        "A": "A is wrong — acceleration triggers on default, not sale.",
+        "C": "C is wrong — escalation raises rent/rate, a lease/ARM concept.",
+        "D": "D is wrong — the habendum clause (\"to have and to hold\") is a deed clause."
+      }
+    },
+    {
+      "id": "q066",
+      "number": 66,
+      "portion": "NATIONAL",
+      "topic": "Financing Concepts & Instruments",
+      "question": "One discount point equals:",
+      "choices": {
+        "A": "1% of the sale price",
+        "B": "1% of the loan amount",
+        "C": "$1,000 flat",
+        "D": "The interest rate"
+      },
+      "answer": "B",
+      "explanation": "**1 point = 1% of the loan amount**, paid to buy down the rate.",
+      "choiceNotes": {
+        "A": "A is wrong — it's a percent of the *loan*, not the sale price.",
+        "C": "C is wrong — not a flat dollar figure.",
+        "D": "D is wrong — points affect the rate but aren't the rate."
+      }
+    },
+    {
+      "id": "q067",
+      "number": 67,
+      "portion": "NATIONAL",
+      "topic": "Financing Concepts & Instruments",
+      "question": "Private mortgage insurance (PMI) on a conventional loan is generally required when:",
+      "choices": {
+        "A": "The loan-to-value ratio exceeds 80% (down payment under 20%)",
+        "B": "The borrower has excellent credit",
+        "C": "The loan is a VA loan",
+        "D": "The buyer pays all cash"
+      },
+      "answer": "A",
+      "explanation": "Conventional lenders typically require **PMI when LTV > 80%** to offset default risk; it can be removed as equity builds.",
+      "choiceNotes": {
+        "B": "B is wrong — credit quality doesn't remove the LTV-based PMI requirement.",
+        "C": "C is wrong — VA loans use a funding fee/guaranty, not PMI.",
+        "D": "D is wrong — all-cash means no loan, so no PMI."
+      }
+    },
+    {
+      "id": "q068",
+      "number": 68,
+      "portion": "NATIONAL",
+      "topic": "Financing Concepts & Instruments",
+      "question": "Loan-to-value (LTV) ratio is:",
+      "choices": {
+        "A": "Loan amount ÷ the lower of appraised value or sale price",
+        "B": "Value ÷ loan amount",
+        "C": "Down payment ÷ loan amount",
+        "D": "Interest ÷ principal"
+      },
+      "answer": "A",
+      "explanation": "**LTV = loan ÷ value**, and lenders use the **lower** of appraised value or sale price.",
+      "choiceNotes": {
+        "B": "B is wrong — inverted.",
+        "C": "C and D are wrong — not the LTV formula.",
+        "D": "C and D are wrong — not the LTV formula."
+      }
+    },
+    {
+      "id": "q069",
+      "number": 69,
+      "portion": "NATIONAL",
+      "topic": "Financing Concepts & Instruments",
+      "question": "In a \"lien theory\" state, during the loan the borrower holds:",
+      "choices": {
+        "A": "No title at all",
+        "B": "Legal title, with the lender holding a lien against the property",
+        "C": "Only equitable title",
+        "D": "A leasehold"
+      },
+      "answer": "B",
+      "explanation": "In **lien theory** states, the borrower keeps **title**; the lender's mortgage is just a **lien**.",
+      "choiceNotes": {
+        "A": "A is wrong — the borrower does hold title.",
+        "C": "C is wrong — that's closer to a contract-for-deed setup, not lien theory.",
+        "D": "D is wrong — the borrower is an owner, not a tenant."
+      }
+    },
+    {
+      "id": "q070",
+      "number": 70,
+      "portion": "NATIONAL",
+      "topic": "Financing Concepts & Instruments",
+      "question": "A reverse mortgage is generally available to homeowners who are at least:",
+      "choices": {
+        "A": "55",
+        "B": "59½",
+        "C": "62",
+        "D": "65"
+      },
+      "answer": "C",
+      "explanation": "Reverse mortgages require the borrower to be **62 or older** and use the home as a principal residence.",
+      "choiceNotes": {
+        "A": "A, B, D are wrong — 55, 59½ (a retirement-account age), and 65 are distractors; the threshold is 62.",
+        "B": "A, B, D are wrong — 55, 59½ (a retirement-account age), and 65 are distractors; the threshold is 62.",
+        "D": "A, B, D are wrong — 55, 59½ (a retirement-account age), and 65 are distractors; the threshold is 62."
+      }
+    },
+    {
+      "id": "q071",
+      "number": 71,
+      "portion": "NATIONAL",
+      "topic": "Financing Concepts & Instruments",
+      "question": "Fee packing, equity stripping, and abusive balloon terms are examples of:",
+      "choices": {
+        "A": "Predatory lending",
+        "B": "Fair lending",
+        "C": "Secondary market activity",
+        "D": "Amortization"
+      },
+      "answer": "A",
+      "explanation": "These abusive practices define **predatory lending**.",
+      "choiceNotes": {
+        "B": "B is wrong — the opposite; fair lending prohibits such abuse.",
+        "C": "C is wrong — the secondary market buys/sells existing loans (Fannie/Freddie).",
+        "D": "D is wrong — amortization is normal loan payoff."
+      }
+    },
+    {
+      "id": "q072",
+      "number": 72,
+      "portion": "NATIONAL",
+      "topic": "Financing Concepts & Instruments",
+      "question": "The secondary mortgage market (e.g., Fannie Mae, Freddie Mac) primarily:",
+      "choices": {
+        "A": "Originates loans directly to consumers",
+        "B": "Buys existing loans from lenders, giving them capital to lend again",
+        "C": "Sets federal interest rates",
+        "D": "Insures FHA loans"
+      },
+      "answer": "B",
+      "explanation": "The **secondary market buys existing loans**, replenishing lenders' funds so they can keep originating.",
+      "choiceNotes": {
+        "A": "A is wrong — that's the *primary* market (banks/brokers to borrowers).",
+        "C": "C is wrong — the Federal Reserve influences rates, not Fannie/Freddie directly.",
+        "D": "D is wrong — the FHA insures loans; that's a separate function."
+      }
+    },
+    {
+      "id": "q073",
+      "number": 73,
+      "portion": "NATIONAL",
+      "topic": "Financing Laws & Government Programs",
+      "question": "The Truth in Lending Act (Regulation Z) primarily requires disclosure of:",
+      "choices": {
+        "A": "The seller's net proceeds",
+        "B": "The Annual Percentage Rate (APR) and total cost of credit",
+        "C": "The listing commission",
+        "D": "The property's assessed value"
+      },
+      "answer": "B",
+      "explanation": "**TILA/Reg Z** focuses on the **cost of credit** — APR, finance charges, and a right of rescission on certain loans.",
+      "choiceNotes": {
+        "A": "A, C, D are wrong — net proceeds, commissions, and assessed value are unrelated to Reg Z disclosures.",
+        "C": "A, C, D are wrong — net proceeds, commissions, and assessed value are unrelated to Reg Z disclosures.",
+        "D": "A, C, D are wrong — net proceeds, commissions, and assessed value are unrelated to Reg Z disclosures."
+      }
+    },
+    {
+      "id": "q074",
+      "number": 74,
+      "portion": "NATIONAL",
+      "topic": "Financing Laws & Government Programs",
+      "question": "Under Regulation Z, if an ad states a specific \"trigger term\" like a down payment amount or monthly payment, the advertiser must:",
+      "choices": {
+        "A": "Nothing further is required",
+        "B": "Disclose additional credit terms (APR, down payment, terms of repayment)",
+        "C": "Only disclose the interest rate",
+        "D": "Get HUD approval first"
+      },
+      "answer": "B",
+      "explanation": "Stating a **trigger term** requires full disclosure of the other key credit terms to prevent misleading ads.",
+      "choiceNotes": {
+        "A": "A is wrong — trigger terms *do* require more disclosure.",
+        "C": "C is wrong — more than the rate must be disclosed.",
+        "D": "D is wrong — HUD doesn't pre-approve loan ads under Reg Z."
+      }
+    },
+    {
+      "id": "q075",
+      "number": 75,
+      "portion": "NATIONAL",
+      "topic": "Financing Laws & Government Programs",
+      "question": "RESPA's key prohibitions include:",
+      "choices": {
+        "A": "Charging interest",
+        "B": "Kickbacks and unearned referral fees among settlement service providers",
+        "C": "Selling loans on the secondary market",
+        "D": "Requiring a down payment"
+      },
+      "answer": "B",
+      "explanation": "**RESPA** bans **kickbacks/unearned fees** and mandates settlement cost disclosures on federally related mortgages.",
+      "choiceNotes": {
+        "A": "A, C, D are wrong — interest, secondary-market sales, and down payments are all legal; RESPA targets referral abuses and disclosure.",
+        "C": "A, C, D are wrong — interest, secondary-market sales, and down payments are all legal; RESPA targets referral abuses and disclosure.",
+        "D": "A, C, D are wrong — interest, secondary-market sales, and down payments are all legal; RESPA targets referral abuses and disclosure."
+      }
+    },
+    {
+      "id": "q076",
+      "number": 76,
+      "portion": "NATIONAL",
+      "topic": "Financing Laws & Government Programs",
+      "question": "The Equal Credit Opportunity Act (ECOA) prohibits lending discrimination based on all EXCEPT:",
+      "choices": {
+        "A": "Race, color, religion, national origin",
+        "B": "Sex, marital status, age",
+        "C": "Receipt of public assistance income",
+        "D": "The borrower's credit score and debt-to-income ratio"
+      },
+      "answer": "D",
+      "explanation": "ECOA protects specific classes; lenders **may** consider genuine creditworthiness like **credit score and DTI**.",
+      "choiceNotes": {
+        "A": "A, B, C are wrong choices — each *is* protected under ECOA.",
+        "B": "A, B, C are wrong choices — each *is* protected under ECOA.",
+        "C": "A, B, C are wrong choices — each *is* protected under ECOA.",
+        "D": "D is correct as the answer — objective credit factors are permissible bases for a decision."
+      }
+    },
+    {
+      "id": "q077",
+      "number": 77,
+      "portion": "NATIONAL",
+      "topic": "Financing Laws & Government Programs",
+      "question": "An FHA loan is:",
+      "choices": {
+        "A": "Guaranteed by the Department of Veterans Affairs",
+        "B": "Insured by the Federal Housing Administration, allowing low down payments",
+        "C": "A conventional loan with 20% down",
+        "D": "A loan only for rural properties"
+      },
+      "answer": "B",
+      "explanation": "**FHA insures** loans made by approved lenders, enabling **low down payments** (and requiring MIP).",
+      "choiceNotes": {
+        "A": "A is wrong — that's the **VA** program.",
+        "C": "C is wrong — FHA is *not* conventional and allows far less than 20% down.",
+        "D": "D is wrong — rural-specific is **USDA**."
+      }
+    },
+    {
+      "id": "q078",
+      "number": 78,
+      "portion": "NATIONAL",
+      "topic": "Financing Laws & Government Programs",
+      "question": "A VA loan is best described as:",
+      "choices": {
+        "A": "Insured by FHA",
+        "B": "Guaranteed by the VA for eligible veterans, often with no down payment",
+        "C": "A subprime loan",
+        "D": "A commercial loan"
+      },
+      "answer": "B",
+      "explanation": "The **VA guarantees** a portion of the loan for eligible veterans, frequently enabling **0% down**.",
+      "choiceNotes": {
+        "A": "A is wrong — FHA insures its own program, not VA loans.",
+        "C": "C and D are wrong — VA loans are neither subprime nor commercial.",
+        "D": "C and D are wrong — VA loans are neither subprime nor commercial."
+      }
+    },
+    {
+      "id": "q079",
+      "number": 79,
+      "portion": "NATIONAL",
+      "topic": "Financing Laws & Government Programs",
+      "question": "A loan program designed to promote homeownership in eligible rural areas is:",
+      "choices": {
+        "A": "FHA",
+        "B": "VA",
+        "C": "USDA Rural Development",
+        "D": "Fannie Mae"
+      },
+      "answer": "C",
+      "explanation": "**USDA Rural Development** loans support buyers in qualifying rural areas, often with no down payment.",
+      "choiceNotes": {
+        "A": "A and B are wrong — FHA and VA aren't rural-specific.",
+        "B": "A and B are wrong — FHA and VA aren't rural-specific.",
+        "D": "D is wrong — Fannie Mae is a secondary-market entity, not a rural loan program."
+      }
+    },
+    {
+      "id": "q080",
+      "number": 80,
+      "portion": "NATIONAL",
+      "topic": "Financing Laws & Government Programs",
+      "question": "The maximum monthly housing payment a lender allows relative to gross income (e.g., 28%) is the:",
+      "choices": {
+        "A": "Loan-to-value ratio",
+        "B": "Front-end (housing) qualifying ratio",
+        "C": "Capitalization rate",
+        "D": "Debt service coverage ratio"
+      },
+      "answer": "B",
+      "explanation": "The **front-end ratio** (often \\~28%) caps housing costs as a share of gross income; the **back-end** (\\~36%) includes all debt.",
+      "choiceNotes": {
+        "A": "A is wrong — LTV compares loan to value, not income.",
+        "C": "C is wrong — cap rate is for income-property valuation.",
+        "D": "D is wrong — DSCR is a commercial metric."
+      }
+    },
+    {
+      "id": "q081",
+      "number": 81,
+      "portion": "NATIONAL",
+      "topic": "Financing Laws & Government Programs",
+      "question": "TRID combined which two disclosures into the Loan Estimate and Closing Disclosure?",
+      "choices": {
+        "A": "The mortgage and the note",
+        "B": "The old Good Faith Estimate and Truth-in-Lending / HUD-1",
+        "C": "The deed and the title policy",
+        "D": "The listing and buyer agreements"
+      },
+      "answer": "B",
+      "explanation": "**TRID** replaced the GFE and early TIL with the **Loan Estimate**, and the HUD-1/final TIL with the **Closing Disclosure**.",
+      "choiceNotes": {
+        "A": "A, C, D are wrong — none are the disclosures TRID consolidated.",
+        "C": "A, C, D are wrong — none are the disclosures TRID consolidated.",
+        "D": "A, C, D are wrong — none are the disclosures TRID consolidated."
+      }
+    },
+    {
+      "id": "q082",
+      "number": 82,
+      "portion": "NATIONAL",
+      "topic": "Financing Laws & Government Programs",
+      "question": "The right of rescission under TILA generally applies to:",
+      "choices": {
+        "A": "The purchase of a primary residence",
+        "B": "Certain refinances and home-equity loans on a principal residence (a 3-day cancellation window)",
+        "C": "All real estate purchases",
+        "D": "Commercial loans only"
+      },
+      "answer": "B",
+      "explanation": "The **3-day right of rescission** applies to certain **refinances/home-equity** loans on a primary residence — *not* to a home purchase.",
+      "choiceNotes": {
+        "A": "A and C are wrong — purchase-money loans to buy a home are excluded from rescission.",
+        "C": "A and C are wrong — purchase-money loans to buy a home are excluded from rescission.",
+        "D": "D is wrong — it's a consumer (residential) protection, not commercial."
+      }
+    },
+    {
+      "id": "q083",
+      "number": 83,
+      "portion": "NATIONAL",
+      "topic": "Financing Laws & Government Programs",
+      "question": "Usury laws address:",
+      "choices": {
+        "A": "Discrimination in housing",
+        "B": "Charging interest above the legal maximum rate",
+        "C": "Improper escrow handling",
+        "D": "Zoning violations"
+      },
+      "answer": "B",
+      "explanation": "**Usury** = charging interest above the legally permitted maximum.",
+      "choiceNotes": {
+        "A": "A, C, D are wrong — those are governed by fair housing, license/trust rules, and zoning respectively.",
+        "C": "A, C, D are wrong — those are governed by fair housing, license/trust rules, and zoning respectively.",
+        "D": "A, C, D are wrong — those are governed by fair housing, license/trust rules, and zoning respectively."
+      }
+    },
+    {
+      "id": "q084",
+      "number": 84,
+      "portion": "NATIONAL",
+      "topic": "Financing Laws & Government Programs",
+      "question": "\"Buying down\" the interest rate at closing by paying points benefits a borrower most when they:",
+      "choices": {
+        "A": "Plan to sell or refinance within a year",
+        "B": "Plan to keep the loan long enough to recoup the upfront cost",
+        "C": "Have a very short-term loan",
+        "D": "Are paying all cash"
+      },
+      "answer": "B",
+      "explanation": "Points cost money now to save on interest over time, so they pay off for a borrower who **holds the loan long term**.",
+      "choiceNotes": {
+        "A": "A and C are wrong — short holding periods don't recoup the upfront cost.",
+        "C": "A and C are wrong — short holding periods don't recoup the upfront cost.",
+        "D": "D is wrong — cash buyers have no loan to buy down."
+      }
+    },
+    {
+      "id": "q085",
+      "number": 85,
+      "portion": "NATIONAL",
+      "topic": "Agency",
+      "question": "The fiduciary duties an agent owes a client are remembered as OLD CAR:",
+      "choices": {
+        "A": "Obedience, Loyalty, Disclosure, Confidentiality, Accounting, Reasonable care",
+        "B": "Offer, Lease, Deed, Contract, Agency, Rescission",
+        "C": "Ownership, Location, Deed, Cost, Appraisal, Recording",
+        "D": "Obedience, Listing, Disclosure, Commission, Agency, Reasonableness"
+      },
+      "answer": "A",
+      "explanation": "**OLD CAR** = **O**bedience, **L**oyalty, **D**isclosure, **C**onfidentiality, **A**ccounting, **R**easonable care/diligence.",
+      "choiceNotes": {
+        "B": "B, C, D are wrong — invented expansions.",
+        "C": "B, C, D are wrong — invented expansions.",
+        "D": "B, C, D are wrong — invented expansions."
+      }
+    },
+    {
+      "id": "q086",
+      "number": 86,
+      "portion": "NATIONAL",
+      "topic": "Agency",
+      "question": "Which duty continues *after* the agency relationship ends?",
+      "choices": {
+        "A": "Loyalty",
+        "B": "Obedience",
+        "C": "Confidentiality",
+        "D": "Accounting for current funds"
+      },
+      "answer": "C",
+      "explanation": "**Confidentiality survives termination** — a former client's private information stays protected indefinitely.",
+      "choiceNotes": {
+        "A": "A, B, D are wrong — loyalty, obedience, and ongoing accounting duties end with the relationship.",
+        "B": "A, B, D are wrong — loyalty, obedience, and ongoing accounting duties end with the relationship.",
+        "D": "A, B, D are wrong — loyalty, obedience, and ongoing accounting duties end with the relationship."
+      }
+    },
+    {
+      "id": "q087",
+      "number": 87,
+      "portion": "NATIONAL",
+      "topic": "Agency",
+      "question": "A listing agent owes an unrepresented buyer (a customer):",
+      "choices": {
+        "A": "Full fiduciary duties",
+        "B": "Loyalty and confidentiality",
+        "C": "Honesty, fair dealing, and disclosure of material facts",
+        "D": "No duties at all"
+      },
+      "answer": "C",
+      "explanation": "To a **customer**, the agent owes **honesty, fairness, and material-fact disclosure** — but not client-level fiduciary duties.",
+      "choiceNotes": {
+        "A": "A and B are wrong — fiduciary duties are reserved for the client.",
+        "B": "A and B are wrong — fiduciary duties are reserved for the client.",
+        "D": "D is wrong — you can never lie to or hide defects from a customer."
+      }
+    },
+    {
+      "id": "q088",
+      "number": 88,
+      "portion": "NATIONAL",
+      "topic": "Agency",
+      "question": "An agent representing both buyer and seller in one transaction is a:",
+      "choices": {
+        "A": "Single agent",
+        "B": "Dual agent (lawful only with both parties' informed consent)",
+        "C": "Subagent",
+        "D": "Designated agent by default"
+      },
+      "answer": "B",
+      "explanation": "**Dual agency** requires the **informed, written consent** of both principals because loyalty is divided.",
+      "choiceNotes": {
+        "A": "A is wrong — single agency represents only one side.",
+        "C": "C is wrong — a **subagent** works for the listing broker to help the seller, not both sides.",
+        "D": "D is wrong — designated agency is a specific arrangement, not the default label for representing both sides."
+      }
+    },
+    {
+      "id": "q089",
+      "number": 89,
+      "portion": "NATIONAL",
+      "topic": "Agency",
+      "question": "A property manager who handles ongoing operations for an owner is typically a:",
+      "choices": {
+        "A": "Special agent",
+        "B": "General agent",
+        "C": "Universal agent",
+        "D": "Non-agent"
+      },
+      "answer": "B",
+      "explanation": "A **general agent** has authority over a *continuing range* of tasks within the owner's business — fitting a property manager.",
+      "choiceNotes": {
+        "A": "A is wrong — a **special agent** is limited to one act (e.g., a listing broker).",
+        "C": "C is wrong — a universal agent has near-unlimited authority (full POA).",
+        "D": "D is wrong — a manager acting for the owner *is* an agent."
+      }
+    },
+    {
+      "id": "q090",
+      "number": 90,
+      "portion": "NATIONAL",
+      "topic": "Agency",
+      "question": "A listing broker hired to find a buyer for one property is a:",
+      "choices": {
+        "A": "General agent",
+        "B": "Universal agent",
+        "C": "Special agent",
+        "D": "Dual agent"
+      },
+      "answer": "C",
+      "explanation": "A **special agent** is authorized for a **single, specific** task — the classic role of a listing broker.",
+      "choiceNotes": {
+        "A": "A is wrong — general agency covers ongoing business.",
+        "B": "B is wrong — universal agency is far broader.",
+        "D": "D is wrong — dual agency describes representing both sides, not scope."
+      }
+    },
+    {
+      "id": "q091",
+      "number": 91,
+      "portion": "NATIONAL",
+      "topic": "Agency",
+      "question": "Agency created by the parties' conduct, without an express agreement, is:",
+      "choices": {
+        "A": "Express agency",
+        "B": "Implied agency",
+        "C": "Ostensible/void agency",
+        "D": "Universal agency"
+      },
+      "answer": "B",
+      "explanation": "**Implied agency** arises from behavior that reasonably indicates an agency relationship, even without a written contract.",
+      "choiceNotes": {
+        "A": "A is wrong — express agency is created by an explicit agreement.",
+        "C": "C is wrong — \"void agency\" isn't a standard type.",
+        "D": "D is wrong — universal describes scope, not how it's created."
+      }
+    },
+    {
+      "id": "q092",
+      "number": 92,
+      "portion": "NATIONAL",
+      "topic": "Agency",
+      "question": "A licensee accidentally creates agency duties to a buyer by giving advice and advocating for them, despite representing the seller. This risk is called:",
+      "choices": {
+        "A": "Designated agency",
+        "B": "Undisclosed/accidental dual agency",
+        "C": "Subagency",
+        "D": "Universal agency"
+      },
+      "answer": "B",
+      "explanation": "Advocating for the other side can create **undisclosed dual agency** — a serious violation because consent wasn't obtained.",
+      "choiceNotes": {
+        "A": "A is wrong — designated agency is a *deliberate*, disclosed arrangement.",
+        "C": "C is wrong — subagency is a formal extension of the listing side.",
+        "D": "D is wrong — universal agency is about broad authority."
+      }
+    },
+    {
+      "id": "q093",
+      "number": 93,
+      "portion": "NATIONAL",
+      "topic": "Agency",
+      "question": "The fiduciary duty of *obedience* means the agent must:",
+      "choices": {
+        "A": "Follow all client instructions, even illegal ones",
+        "B": "Follow the client's lawful instructions",
+        "C": "Obey the other party",
+        "D": "Obey the MLS above the client"
+      },
+      "answer": "B",
+      "explanation": "Obedience means following the client's **lawful** instructions — never illegal ones.",
+      "choiceNotes": {
+        "A": "A is wrong — agents must refuse illegal instructions.",
+        "C": "C and D are wrong — obedience runs to the *client*, within the law.",
+        "D": "C and D are wrong — obedience runs to the *client*, within the law."
+      }
+    },
+    {
+      "id": "q094",
+      "number": 94,
+      "portion": "NATIONAL",
+      "topic": "Agency",
+      "question": "The duty of *accounting* requires an agent to:",
+      "choices": {
+        "A": "Prepare the client's tax return",
+        "B": "Promptly report and safeguard all money and property entrusted to them",
+        "C": "Provide a market analysis",
+        "D": "Disclose their commission to the public"
+      },
+      "answer": "B",
+      "explanation": "**Accounting** = safeguarding and reporting all funds/documents (e.g., earnest money) belonging to the client.",
+      "choiceNotes": {
+        "A": "A is wrong — agents don't do clients' taxes.",
+        "C": "C is wrong — that's part of service, not the accounting duty.",
+        "D": "D is wrong — public commission disclosure isn't the accounting duty."
+      }
+    },
+    {
+      "id": "q095",
+      "number": 95,
+      "portion": "NATIONAL",
+      "topic": "Agency",
+      "question": "A material fact that must be disclosed is best described as:",
+      "choices": {
+        "A": "The seller's reason for moving, always",
+        "B": "A fact that could affect a reasonable buyer's decision or the property's value",
+        "C": "The listing agent's commission split",
+        "D": "The neighbors' incomes"
+      },
+      "answer": "B",
+      "explanation": "**Material facts** are those that would influence a reasonable buyer's decision or the value (e.g., a leaking roof).",
+      "choiceNotes": {
+        "A": "A is wrong — a seller's motivation is usually *confidential*, not a required disclosure.",
+        "C": "C and D are wrong — commission splits and neighbors' incomes aren't material property facts.",
+        "D": "C and D are wrong — commission splits and neighbors' incomes aren't material property facts."
+      }
+    },
+    {
+      "id": "q096",
+      "number": 96,
+      "portion": "NATIONAL",
+      "topic": "Agency",
+      "question": "An agency relationship can terminate by all of the following EXCEPT:",
+      "choices": {
+        "A": "Completion (performance) of the purpose",
+        "B": "Mutual agreement of the parties",
+        "C": "Expiration of the term",
+        "D": "The agent's unilateral decision to keep the client's confidential info secret"
+      },
+      "answer": "D",
+      "explanation": "Keeping information confidential is an ongoing *duty*, not a method of termination.",
+      "choiceNotes": {
+        "A": "A, B, C are wrong choices — performance, mutual agreement, and expiration all *do* terminate agency (as do death, incapacity, destruction of the property).",
+        "B": "A, B, C are wrong choices — performance, mutual agreement, and expiration all *do* terminate agency (as do death, incapacity, destruction of the property).",
+        "C": "A, B, C are wrong choices — performance, mutual agreement, and expiration all *do* terminate agency (as do death, incapacity, destruction of the property).",
+        "D": "D is correct as the answer — it isn't a termination method."
+      }
+    },
+    {
+      "id": "q097",
+      "number": 97,
+      "portion": "NATIONAL",
+      "topic": "Agency",
+      "question": "A subagent in a traditional MLS arrangement owes fiduciary duties to:",
+      "choices": {
+        "A": "The buyer",
+        "B": "The seller (the listing broker's client)",
+        "C": "Both parties equally",
+        "D": "The MLS"
+      },
+      "answer": "B",
+      "explanation": "A **subagent** helps the listing broker and owes duties to the **seller**, not the buyer they may be working with.",
+      "choiceNotes": {
+        "A": "A is wrong — this is the danger: the buyer may wrongly assume the subagent represents them.",
+        "C": "C is wrong — that would be dual agency.",
+        "D": "D is wrong — duties run to the client, not the MLS."
+      }
+    },
+    {
+      "id": "q098",
+      "number": 98,
+      "portion": "NATIONAL",
+      "topic": "Agency",
+      "question": "A transaction broker (facilitator) is best described as:",
+      "choices": {
+        "A": "A dual agent",
+        "B": "A non-agent who helps the transaction without representing either party as a fiduciary",
+        "C": "A subagent of the seller",
+        "D": "The buyer's exclusive agent"
+      },
+      "answer": "B",
+      "explanation": "A **transaction broker/facilitator** assists both parties **without** owing fiduciary duties to either.",
+      "choiceNotes": {
+        "A": "A is wrong — a facilitator isn't a dual *agent*; the whole point is no fiduciary representation.",
+        "C": "C and D are wrong — a facilitator represents neither side exclusively.",
+        "D": "C and D are wrong — a facilitator represents neither side exclusively."
+      }
+    },
+    {
+      "id": "q099",
+      "number": 99,
+      "portion": "NATIONAL",
+      "topic": "Agency",
+      "question": "\"Puffing\" differs from misrepresentation because puffing is:",
+      "choices": {
+        "A": "An illegal false statement of fact",
+        "B": "A legal statement of opinion or exaggeration (\"best view in town\")",
+        "C": "A material fact that must be disclosed",
+        "D": "A fiduciary duty"
+      },
+      "answer": "B",
+      "explanation": "**Puffing** is lawful opinion/exaggeration; **misrepresentation/fraud** is a false statement of *fact*.",
+      "choiceNotes": {
+        "A": "A is wrong — puffing is legal opinion, not a false fact.",
+        "C": "C is wrong — puffing isn't a required disclosure.",
+        "D": "D is wrong — it isn't a duty."
+      }
+    },
+    {
+      "id": "q100",
+      "number": 100,
+      "portion": "NATIONAL",
+      "topic": "Agency",
+      "question": "Designated agency allows a broker to:",
+      "choices": {
+        "A": "Represent both parties personally as one agent",
+        "B": "Assign different affiliated licensees to represent the buyer and the seller separately",
+        "C": "Avoid all agency disclosure",
+        "D": "Refuse to represent anyone"
+      },
+      "answer": "B",
+      "explanation": "**Designated agency** splits representation so one licensee serves the buyer and another the seller, within the same firm.",
+      "choiceNotes": {
+        "A": "A is wrong — that's dual agency by one person.",
+        "C": "C is wrong — disclosure is still required.",
+        "D": "D is wrong — the broker is representing both, just through different agents."
+      }
+    },
+    {
+      "id": "q101",
+      "number": 101,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "The essential elements of a valid contract include all EXCEPT:",
+      "choices": {
+        "A": "Offer and acceptance (mutual assent)",
+        "B": "Consideration",
+        "C": "A licensed real estate agent",
+        "D": "Legal purpose and competent parties"
+      },
+      "answer": "C",
+      "explanation": "Valid contracts need mutual assent, consideration, competent parties, and lawful purpose (real estate also needs writing under the Statute of Frauds). An **agent is not required**.",
+      "choiceNotes": {
+        "A": "A, B, D are wrong choices — each is a genuine element.",
+        "B": "A, B, D are wrong choices — each is a genuine element.",
+        "D": "A, B, D are wrong choices — each is a genuine element.",
+        "C": "C is correct as the answer — parties can contract without any agent."
+      }
+    },
+    {
+      "id": "q102",
+      "number": 102,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "A contract that appears valid but can be cancelled by one party due to a defect (e.g., fraud, duress, minority) is:",
+      "choices": {
+        "A": "Void",
+        "B": "Voidable",
+        "C": "Executed",
+        "D": "Unenforceable"
+      },
+      "answer": "B",
+      "explanation": "**Voidable** = valid until the injured/protected party elects to rescind.",
+      "choiceNotes": {
+        "A": "A is wrong — **void** means no legal effect from the start (e.g., illegal purpose).",
+        "C": "C is wrong — **executed** means fully performed.",
+        "D": "D is wrong — **unenforceable** is valid but can't be enforced in court (e.g., not in writing when required)."
+      }
+    },
+    {
+      "id": "q103",
+      "number": 103,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "A contract for an illegal purpose is:",
+      "choices": {
+        "A": "Voidable by either party",
+        "B": "Void",
+        "C": "Enforceable if in writing",
+        "D": "Executory"
+      },
+      "answer": "B",
+      "explanation": "An illegal objective makes a contract **void** — it never had legal effect.",
+      "choiceNotes": {
+        "A": "A is wrong — void, not merely voidable.",
+        "C": "C is wrong — writing can't cure illegality.",
+        "D": "D is wrong — \"executory\" describes an unperformed contract, not legality."
+      }
+    },
+    {
+      "id": "q104",
+      "number": 104,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "The Statute of Frauds requires that contracts for the sale of real estate be:",
+      "choices": {
+        "A": "Notarized",
+        "B": "In writing and signed to be enforceable",
+        "C": "Recorded",
+        "D": "Witnessed by two people"
+      },
+      "answer": "B",
+      "explanation": "Real estate contracts must be **in writing and signed** to be enforceable under the **Statute of Frauds**.",
+      "choiceNotes": {
+        "A": "A is wrong — notarization is not the general requirement for enforceability.",
+        "C": "C is wrong — recording gives notice but isn't required for a valid contract.",
+        "D": "D is wrong — two witnesses aren't the general rule."
+      }
+    },
+    {
+      "id": "q105",
+      "number": 105,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "A contract in which both parties still have duties to perform is:",
+      "choices": {
+        "A": "Executed",
+        "B": "Executory",
+        "C": "Void",
+        "D": "Unilateral"
+      },
+      "answer": "B",
+      "explanation": "**Executory** = not yet fully performed (e.g., after signing, before closing).",
+      "choiceNotes": {
+        "A": "A is wrong — **executed** = fully performed.",
+        "C": "C is wrong — void has no legal effect.",
+        "D": "D is wrong — **unilateral** describes who is obligated (one party), not performance status."
+      }
+    },
+    {
+      "id": "q106",
+      "number": 106,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "A unilateral contract is one where:",
+      "choices": {
+        "A": "Both parties exchange promises",
+        "B": "Only one party is obligated to perform unless the other acts",
+        "C": "Neither party is bound",
+        "D": "The contract is void"
+      },
+      "answer": "B",
+      "explanation": "In a **unilateral** contract, one party promises to perform *only if* the other performs an act (e.g., an option, a reward).",
+      "choiceNotes": {
+        "A": "A is wrong — that's a **bilateral** contract (promise for a promise).",
+        "C": "C and D are wrong — a unilateral contract can be binding once the act is performed.",
+        "D": "C and D are wrong — a unilateral contract can be binding once the act is performed."
+      }
+    },
+    {
+      "id": "q107",
+      "number": 107,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "A buyer signs an offer with earnest money and delivers it to the seller. Until acceptance, this is:",
+      "choices": {
+        "A": "A binding contract",
+        "B": "An offer",
+        "C": "An option",
+        "D": "A counteroffer"
+      },
+      "answer": "B",
+      "explanation": "A signed offer + earnest money is an **offer**; a contract forms only on the seller's communicated **acceptance**.",
+      "choiceNotes": {
+        "A": "A is wrong — no acceptance yet.",
+        "C": "C is wrong — an option is a paid right to buy, separate concept.",
+        "D": "D is wrong — a counter comes from the seller."
+      }
+    },
+    {
+      "id": "q108",
+      "number": 108,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "When a seller changes a term of the buyer's offer and returns it, the original offer is:",
+      "choices": {
+        "A": "Accepted",
+        "B": "Rejected, and a counteroffer is created",
+        "C": "Automatically binding",
+        "D": "Converted to an option"
+      },
+      "answer": "B",
+      "explanation": "Any change = a **counteroffer**, which **rejects** the original and hands the decision back to the buyer.",
+      "choiceNotes": {
+        "A": "A is wrong — changing terms is not acceptance (mirror-image rule).",
+        "C": "C is wrong — nothing is binding until someone accepts unchanged terms.",
+        "D": "D is wrong — it doesn't become an option."
+      }
+    },
+    {
+      "id": "q109",
+      "number": 109,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "\"Time is of the essence\" in a contract means:",
+      "choices": {
+        "A": "The contract lasts forever",
+        "B": "Deadlines must be met exactly or a party is in breach",
+        "C": "The closing can happen anytime",
+        "D": "Only the seller must act on time"
+      },
+      "answer": "B",
+      "explanation": "This clause makes stated **deadlines strictly binding** — miss one and you may breach.",
+      "choiceNotes": {
+        "A": "A is wrong — it's about deadlines, not duration.",
+        "C": "C is wrong — it makes timing *strict*, not flexible.",
+        "D": "D is wrong — it binds all parties, not just the seller."
+      }
+    },
+    {
+      "id": "q110",
+      "number": 110,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "Earnest money in a purchase agreement functions as:",
+      "choices": {
+        "A": "The full purchase price",
+        "B": "A good-faith deposit showing the buyer's serious intent",
+        "C": "The commission",
+        "D": "A required government fee"
+      },
+      "answer": "B",
+      "explanation": "**Earnest money** is a good-faith deposit; its amount is set by **agreement of the parties**, not by law.",
+      "choiceNotes": {
+        "A": "A is wrong — it's a deposit, not the full price.",
+        "C": "C is wrong — it isn't the commission.",
+        "D": "D is wrong — it's not a government fee."
+      }
+    },
+    {
+      "id": "q111",
+      "number": 111,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "A pre-agreed sum the parties set as damages for breach is:",
+      "choices": {
+        "A": "Specific performance",
+        "B": "Liquidated damages",
+        "C": "Punitive damages",
+        "D": "Consideration"
+      },
+      "answer": "B",
+      "explanation": "**Liquidated damages** are a sum agreed in advance to compensate for a breach (often the earnest money in a purchase contract).",
+      "choiceNotes": {
+        "A": "A is wrong — **specific performance** compels completion of the sale, not a money sum.",
+        "C": "C is wrong — punitive damages punish; not the pre-set contract remedy.",
+        "D": "D is wrong — consideration is what each party gives; not a breach remedy."
+      }
+    },
+    {
+      "id": "q112",
+      "number": 112,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "A buyer sues to force the seller to complete the sale of a unique property. This remedy is:",
+      "choices": {
+        "A": "Rescission",
+        "B": "Specific performance",
+        "C": "Liquidated damages",
+        "D": "Novation"
+      },
+      "answer": "B",
+      "explanation": "**Specific performance** compels a party to perform because real estate is considered unique and money may not suffice.",
+      "choiceNotes": {
+        "A": "A is wrong — **rescission** unwinds the contract, the opposite of forcing performance.",
+        "C": "C is wrong — liquidated damages is a money remedy.",
+        "D": "D is wrong — novation swaps parties."
+      }
+    },
+    {
+      "id": "q113",
+      "number": 113,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "Transferring one's *rights* under a contract to another party, while possibly remaining secondarily liable, is:",
+      "choices": {
+        "A": "Novation",
+        "B": "Assignment",
+        "C": "Rescission",
+        "D": "Subordination"
+      },
+      "answer": "B",
+      "explanation": "**Assignment** transfers rights; the original party often remains **secondarily liable**.",
+      "choiceNotes": {
+        "A": "A is wrong — **novation** substitutes a new party and *releases* the original.",
+        "C": "C is wrong — rescission cancels the contract.",
+        "D": "D is wrong — subordination reorders lien priority."
+      }
+    },
+    {
+      "id": "q114",
+      "number": 114,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "The proper way to change a term in a binding contract is to:",
+      "choices": {
+        "A": "Cross it out silently",
+        "B": "Execute a written, signed amendment",
+        "C": "Verbally agree only",
+        "D": "Record a new deed"
+      },
+      "answer": "B",
+      "explanation": "Changes to a binding contract are made via a **signed amendment** (an addendum *adds* new terms).",
+      "choiceNotes": {
+        "A": "A is wrong — silent changes aren't enforceable/agreed.",
+        "C": "C is wrong — real estate contract changes should be in writing.",
+        "D": "D is wrong — a deed transfers title; it doesn't amend a contract."
+      }
+    },
+    {
+      "id": "q115",
+      "number": 115,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "A contract signed under threat or coercion is:",
+      "choices": {
+        "A": "Valid and binding",
+        "B": "Voidable due to duress",
+        "C": "Void due to illegality",
+        "D": "Executed"
+      },
+      "answer": "B",
+      "explanation": "**Duress** makes a contract **voidable** by the coerced party.",
+      "choiceNotes": {
+        "A": "A is wrong — coercion undermines genuine assent.",
+        "C": "C is wrong — duress makes it voidable, not void for illegality.",
+        "D": "D is wrong — \"executed\" refers to performance, not validity."
+      }
+    },
+    {
+      "id": "q116",
+      "number": 116,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "An option contract gives the optionee:",
+      "choices": {
+        "A": "An obligation to buy",
+        "B": "The right, but not the obligation, to buy within a set time for agreed consideration",
+        "C": "Immediate title",
+        "D": "A lease with no purchase right"
+      },
+      "answer": "B",
+      "explanation": "An **option** grants the **right (not obligation)** to purchase during a period; the optionor cannot force the sale.",
+      "choiceNotes": {
+        "A": "A is wrong — the optionee is not obligated to buy.",
+        "C": "C is wrong — no title passes just by holding an option.",
+        "D": "D is wrong — an option includes a purchase right."
+      }
+    },
+    {
+      "id": "q117",
+      "number": 117,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "A right of first refusal gives a party:",
+      "choices": {
+        "A": "The obligation to buy at a set price",
+        "B": "The right to match a bona fide offer before the owner sells to someone else",
+        "C": "Immediate ownership",
+        "D": "A guaranteed commission"
+      },
+      "answer": "B",
+      "explanation": "A **right of first refusal** lets the holder **match** a third party's offer before the owner accepts it.",
+      "choiceNotes": {
+        "A": "A is wrong — no obligation to buy exists.",
+        "C": "C is wrong — no ownership transfers automatically.",
+        "D": "D is wrong — unrelated to commission."
+      }
+    },
+    {
+      "id": "q118",
+      "number": 118,
+      "portion": "NATIONAL",
+      "topic": "Contracts",
+      "question": "A contract that is valid but cannot be enforced in court (e.g., an oral real estate sale) is:",
+      "choices": {
+        "A": "Void",
+        "B": "Voidable",
+        "C": "Unenforceable",
+        "D": "Executed"
+      },
+      "answer": "C",
+      "explanation": "**Unenforceable** contracts are otherwise valid but fail a legal requirement for court enforcement (like the writing requirement).",
+      "choiceNotes": {
+        "A": "A is wrong — void means no legal effect at all.",
+        "B": "B is wrong — voidable can be cancelled by a party for a defect like fraud.",
+        "D": "D is wrong — executed means performed."
+      }
+    },
+    {
+      "id": "q119",
+      "number": 119,
+      "portion": "NATIONAL",
+      "topic": "Listing & Buyer Agreements",
+      "question": "Under an *exclusive right to sell* listing, the broker earns a commission if the property sells during the term:",
+      "choices": {
+        "A": "Only if the broker personally finds the buyer",
+        "B": "No matter who finds the buyer (even the seller)",
+        "C": "Only if another broker sells it",
+        "D": "Never"
+      },
+      "answer": "B",
+      "explanation": "With **exclusive right to sell**, the listing broker is paid **regardless of who** procures the buyer.",
+      "choiceNotes": {
+        "A": "A is wrong — that describes exclusive agency, not exclusive right to sell.",
+        "C": "C is wrong — the broker is paid even if the seller sells it.",
+        "D": "D is wrong — the broker is definitely entitled if it sells during the term."
+      }
+    },
+    {
+      "id": "q120",
+      "number": 120,
+      "portion": "NATIONAL",
+      "topic": "Listing & Buyer Agreements",
+      "question": "Under an *exclusive agency* listing, if the *seller* finds the buyer with no agent involved, the listing broker:",
+      "choices": {
+        "A": "Is still owed a full commission",
+        "B": "Is owed no commission",
+        "C": "Is owed half a commission",
+        "D": "May sue for specific performance"
+      },
+      "answer": "B",
+      "explanation": "In **exclusive agency**, the seller reserves the right to sell it themselves **commission-free**; the broker is paid only if an agent procures the buyer.",
+      "choiceNotes": {
+        "A": "A is wrong — that's exclusive right to sell.",
+        "C": "C and D are wrong — no partial commission or performance suit arises from the seller's own sale.",
+        "D": "C and D are wrong — no partial commission or performance suit arises from the seller's own sale."
+      }
+    },
+    {
+      "id": "q121",
+      "number": 121,
+      "portion": "NATIONAL",
+      "topic": "Listing & Buyer Agreements",
+      "question": "An *open* listing means:",
+      "choices": {
+        "A": "Only one broker is authorized",
+        "B": "The seller may list with multiple brokers and pay only the one who procures the buyer",
+        "C": "The listing is automatically exclusive",
+        "D": "No commission is ever paid"
+      },
+      "answer": "B",
+      "explanation": "In an **open** listing, several brokers may compete; only the **procuring** broker is paid (and the seller may sell alone commission-free).",
+      "choiceNotes": {
+        "A": "A is wrong — open listings allow multiple brokers.",
+        "C": "C is wrong — it's the opposite of exclusive.",
+        "D": "D is wrong — the procuring broker is paid."
+      }
+    },
+    {
+      "id": "q122",
+      "number": 122,
+      "portion": "NATIONAL",
+      "topic": "Listing & Buyer Agreements",
+      "question": "A *net* listing (where the broker keeps any amount above a set price to the seller) is:",
+      "choices": {
+        "A": "Encouraged nationwide",
+        "B": "Discouraged or illegal in many states due to conflict-of-interest risk",
+        "C": "Required for luxury homes",
+        "D": "The same as an open listing"
+      },
+      "answer": "B",
+      "explanation": "**Net listings** create a conflict of interest and are **discouraged or prohibited** in many states.",
+      "choiceNotes": {
+        "A": "A is wrong — they're disfavored, not encouraged.",
+        "C": "C is wrong — no such requirement.",
+        "D": "D is wrong — a net listing is about pricing/compensation, not an open listing."
+      }
+    },
+    {
+      "id": "q123",
+      "number": 123,
+      "portion": "NATIONAL",
+      "topic": "Listing & Buyer Agreements",
+      "question": "\"Procuring cause\" determines:",
+      "choices": {
+        "A": "Which broker earns the commission by being the primary cause of the sale",
+        "B": "The property's value",
+        "C": "The zoning classification",
+        "D": "The loan amount"
+      },
+      "answer": "A",
+      "explanation": "**Procuring cause** is the broker whose efforts primarily brought about the ready, willing, and able buyer — key in commission disputes.",
+      "choiceNotes": {
+        "B": "B, C, D are wrong — unrelated to procuring cause.",
+        "C": "B, C, D are wrong — unrelated to procuring cause.",
+        "D": "B, C, D are wrong — unrelated to procuring cause."
+      }
+    },
+    {
+      "id": "q124",
+      "number": 124,
+      "portion": "NATIONAL",
+      "topic": "Listing & Buyer Agreements",
+      "question": "A listing agreement is what kind of agency, and it typically terminates when:",
+      "choices": {
+        "A": "General agency; never",
+        "B": "Special agency; at expiration, performance, or mutual agreement (among others)",
+        "C": "Universal agency; only at closing",
+        "D": "Dual agency; at the seller's death only"
+      },
+      "answer": "B",
+      "explanation": "A listing is a **special agency** (one task) that ends by **expiration, performance, mutual agreement, death, or destruction**.",
+      "choiceNotes": {
+        "A": "A is wrong — it's special, not general, and it does terminate.",
+        "C": "C is wrong — universal agency is too broad; multiple termination events exist.",
+        "D": "D is wrong — it's not dual agency, and death is only one of several triggers."
+      }
+    },
+    {
+      "id": "q125",
+      "number": 125,
+      "portion": "NATIONAL",
+      "topic": "Property Disclosures & Environmental",
+      "question": "A latent defect is:",
+      "choices": {
+        "A": "An obvious, visible problem",
+        "B": "A hidden defect not readily discoverable by inspection that the seller/agent must disclose if known",
+        "C": "A cosmetic preference",
+        "D": "A zoning restriction"
+      },
+      "answer": "B",
+      "explanation": "**Latent defects** are hidden material problems (e.g., a cracked foundation behind drywall) that must be disclosed if known.",
+      "choiceNotes": {
+        "A": "A is wrong — that's a *patent* (obvious) defect.",
+        "C": "C and D are wrong — neither is a latent defect.",
+        "D": "C and D are wrong — neither is a latent defect."
+      }
+    },
+    {
+      "id": "q126",
+      "number": 126,
+      "portion": "NATIONAL",
+      "topic": "Property Disclosures & Environmental",
+      "question": "Under the federal lead-based paint rule, sellers of pre-1978 housing must give buyers:",
+      "choices": {
+        "A": "A 30-day repair guarantee",
+        "B": "The EPA pamphlet, disclosure of known hazards, and a 10-day opportunity to test",
+        "C": "A new coat of paint",
+        "D": "A radon test"
+      },
+      "answer": "B",
+      "explanation": "The rule requires the **EPA pamphlet**, **disclosure of known hazards/records**, and a **10-day** inspection window.",
+      "choiceNotes": {
+        "A": "A is wrong — no repair guarantee is required.",
+        "C": "C is wrong — no repainting mandate.",
+        "D": "D is wrong — that's for radon, a different hazard."
+      }
+    },
+    {
+      "id": "q127",
+      "number": 127,
+      "portion": "NATIONAL",
+      "topic": "Property Disclosures & Environmental",
+      "question": "A \"stigmatized property\" is one that:",
+      "choices": {
+        "A": "Has a structural defect",
+        "B": "Is psychologically impacted by an event (e.g., a death) rather than a physical defect",
+        "C": "Violates zoning",
+        "D": "Has an open lien"
+      },
+      "answer": "B",
+      "explanation": "**Stigmatized** properties are affected by events/perceptions (death, crime, alleged hauntings); disclosure rules vary by state.",
+      "choiceNotes": {
+        "A": "A, C, D are wrong — those are physical/legal issues, not stigma.",
+        "C": "A, C, D are wrong — those are physical/legal issues, not stigma.",
+        "D": "A, C, D are wrong — those are physical/legal issues, not stigma."
+      }
+    },
+    {
+      "id": "q128",
+      "number": 128,
+      "portion": "NATIONAL",
+      "topic": "Property Disclosures & Environmental",
+      "question": "Carbon monoxide is best described as:",
+      "choices": {
+        "A": "A visible smoke",
+        "B": "An odorless, colorless gas from burning fuels that can be deadly",
+        "C": "A radioactive soil gas",
+        "D": "A type of mold"
+      },
+      "answer": "B",
+      "explanation": "**Carbon monoxide** is an odorless, colorless combustion gas; detectors are recommended on every level.",
+      "choiceNotes": {
+        "A": "A is wrong — CO is invisible.",
+        "C": "C is wrong — that's radon.",
+        "D": "D is wrong — that's mold."
+      }
+    },
+    {
+      "id": "q129",
+      "number": 129,
+      "portion": "NATIONAL",
+      "topic": "Property Disclosures & Environmental",
+      "question": "Asbestos is primarily a concern because:",
+      "choices": {
+        "A": "It is radioactive",
+        "B": "Its fibers, when disturbed, can be inhaled and cause respiratory disease",
+        "C": "It attracts termites",
+        "D": "It causes flooding"
+      },
+      "answer": "B",
+      "explanation": "**Asbestos** (old insulation/flooring) releases harmful **fibers** when disturbed.",
+      "choiceNotes": {
+        "A": "A is wrong — asbestos isn't radioactive (radon is).",
+        "C": "C and D are wrong — unrelated hazards.",
+        "D": "C and D are wrong — unrelated hazards."
+      }
+    },
+    {
+      "id": "q130",
+      "number": 130,
+      "portion": "NATIONAL",
+      "topic": "Property Disclosures & Environmental",
+      "question": "The Superfund law (CERCLA) is chiefly concerned with:",
+      "choices": {
+        "A": "Fair housing",
+        "B": "Cleanup and liability for hazardous waste contamination",
+        "C": "Loan disclosures",
+        "D": "Zoning appeals"
+      },
+      "answer": "B",
+      "explanation": "**CERCLA** governs **hazardous-waste cleanup and liability**.",
+      "choiceNotes": {
+        "A": "A, C, D are wrong — those fall under fair housing law, RESPA/TILA, and zoning respectively.",
+        "C": "A, C, D are wrong — those fall under fair housing law, RESPA/TILA, and zoning respectively.",
+        "D": "A, C, D are wrong — those fall under fair housing law, RESPA/TILA, and zoning respectively."
+      }
+    },
+    {
+      "id": "q131",
+      "number": 131,
+      "portion": "NATIONAL",
+      "topic": "Property Disclosures & Environmental",
+      "question": "The primary duty to disclose known material defects rests with the:",
+      "choices": {
+        "A": "Buyer",
+        "B": "Seller (with agents ensuring compliance)",
+        "C": "Appraiser",
+        "D": "Lender"
+      },
+      "answer": "B",
+      "explanation": "The **seller** must disclose known material defects; agents ensure the process is followed and disclose facts they know.",
+      "choiceNotes": {
+        "A": "A is wrong — buyers receive disclosures; they don't make them.",
+        "C": "C and D are wrong — appraisers and lenders have separate roles.",
+        "D": "C and D are wrong — appraisers and lenders have separate roles."
+      }
+    },
+    {
+      "id": "q132",
+      "number": 132,
+      "portion": "NATIONAL",
+      "topic": "Property Disclosures & Environmental",
+      "question": "An underground storage tank (UST) on a property is a concern mainly because of:",
+      "choices": {
+        "A": "Property tax increases",
+        "B": "Potential soil and groundwater contamination and cleanup liability",
+        "C": "Zoning density",
+        "D": "Fair housing"
+      },
+      "answer": "B",
+      "explanation": "Leaking **USTs** can contaminate soil/groundwater, triggering environmental **cleanup liability**.",
+      "choiceNotes": {
+        "A": "A, C, D are wrong — unrelated to the core UST concern.",
+        "C": "A, C, D are wrong — unrelated to the core UST concern.",
+        "D": "A, C, D are wrong — unrelated to the core UST concern."
+      }
+    },
+    {
+      "id": "q133",
+      "number": 133,
+      "portion": "NATIONAL",
+      "topic": "Transfer of Title, Deeds & Recording",
+      "question": "Which deed offers the grantee the greatest protection?",
+      "choices": {
+        "A": "Quitclaim deed",
+        "B": "General warranty deed",
+        "C": "Bargain and sale deed",
+        "D": "Special warranty deed"
+      },
+      "answer": "B",
+      "explanation": "A **general warranty deed** warrants title against defects arising during *and before* the grantor's ownership — the most protection.",
+      "choiceNotes": {
+        "A": "A is wrong — a quitclaim gives the *least* (no warranties).",
+        "C": "C is wrong — a bargain and sale deed generally implies ownership but warrants little.",
+        "D": "D is wrong — a special warranty deed covers only the grantor's period of ownership."
+      }
+    },
+    {
+      "id": "q134",
+      "number": 134,
+      "portion": "NATIONAL",
+      "topic": "Transfer of Title, Deeds & Recording",
+      "question": "A quitclaim deed:",
+      "choices": {
+        "A": "Guarantees clear title",
+        "B": "Transfers only whatever interest the grantor may have, with no warranties",
+        "C": "Is used mostly in arm's-length sales",
+        "D": "Provides the most buyer protection"
+      },
+      "answer": "B",
+      "explanation": "A **quitclaim** conveys only the grantor's interest (if any) with **no warranties** — used to clear clouds or transfer between family.",
+      "choiceNotes": {
+        "A": "A and D are wrong — it offers no guarantees or protection.",
+        "D": "A and D are wrong — it offers no guarantees or protection.",
+        "C": "C is wrong — it's uncommon in ordinary sales."
+      }
+    },
+    {
+      "id": "q135",
+      "number": 135,
+      "portion": "NATIONAL",
+      "topic": "Transfer of Title, Deeds & Recording",
+      "question": "Essential elements of a valid deed include all EXCEPT:",
+      "choices": {
+        "A": "A competent grantor and identifiable grantee",
+        "B": "A granting clause and legal description",
+        "C": "The grantor's signature and delivery/acceptance",
+        "D": "The grantee's signature"
+      },
+      "answer": "D",
+      "explanation": "A deed requires the **grantor's** signature; the **grantee does not sign**.",
+      "choiceNotes": {
+        "A": "A, B, C are wrong choices — each is required.",
+        "B": "A, B, C are wrong choices — each is required.",
+        "C": "A, B, C are wrong choices — each is required.",
+        "D": "D is correct as the answer — the grantee's signature isn't needed."
+      }
+    },
+    {
+      "id": "q136",
+      "number": 136,
+      "portion": "NATIONAL",
+      "topic": "Transfer of Title, Deeds & Recording",
+      "question": "Recording a deed provides:",
+      "choices": {
+        "A": "Actual notice",
+        "B": "Constructive notice to the world",
+        "C": "A title guarantee",
+        "D": "Physical possession"
+      },
+      "answer": "B",
+      "explanation": "Recording gives **constructive notice** — everyone is legally deemed to know of the interest.",
+      "choiceNotes": {
+        "A": "A is wrong — actual notice is direct knowledge.",
+        "C": "C is wrong — recording doesn't guarantee title.",
+        "D": "D is wrong — recording is separate from possession."
+      }
+    },
+    {
+      "id": "q137",
+      "number": 137,
+      "portion": "NATIONAL",
+      "topic": "Transfer of Title, Deeds & Recording",
+      "question": "Title insurance protects against:",
+      "choices": {
+        "A": "Future physical damage to the home",
+        "B": "Losses from title defects, liens, or ownership claims that existed before the policy",
+        "C": "Loan default",
+        "D": "Zoning changes"
+      },
+      "answer": "B",
+      "explanation": "**Title insurance** covers **pre-existing** title defects/claims (owner's and lender's policies).",
+      "choiceNotes": {
+        "A": "A is wrong — that's hazard insurance.",
+        "C": "C is wrong — that's not title coverage.",
+        "D": "D is wrong — future zoning changes aren't title defects."
+      }
+    },
+    {
+      "id": "q138",
+      "number": 138,
+      "portion": "NATIONAL",
+      "topic": "Transfer of Title, Deeds & Recording",
+      "question": "Acquiring title by open, notorious, hostile, continuous possession for a statutory period is:",
+      "choices": {
+        "A": "Accretion",
+        "B": "Adverse possession",
+        "C": "Dedication",
+        "D": "Escheat"
+      },
+      "answer": "B",
+      "explanation": "**Adverse possession** (\"squatter's rights\") transfers title through qualifying long-term possession.",
+      "choiceNotes": {
+        "A": "A is wrong — accretion is gradual land addition by water.",
+        "C": "C is wrong — dedication is a voluntary gift to public use.",
+        "D": "D is wrong — escheat is reversion to the state with no heirs."
+      }
+    },
+    {
+      "id": "q139",
+      "number": 139,
+      "portion": "NATIONAL",
+      "topic": "Transfer of Title, Deeds & Recording",
+      "question": "Gradual addition of land by waterborne soil deposits is:",
+      "choices": {
+        "A": "Accretion",
+        "B": "Avulsion",
+        "C": "Erosion",
+        "D": "Reliction"
+      },
+      "answer": "A",
+      "explanation": "**Accretion** is the slow buildup of land by deposited soil.",
+      "choiceNotes": {
+        "B": "B is wrong — **avulsion** is a *sudden* loss/addition of land.",
+        "C": "C is wrong — **erosion** is gradual loss.",
+        "D": "D is wrong — **reliction** is land exposed when water recedes."
+      }
+    },
+    {
+      "id": "q140",
+      "number": 140,
+      "portion": "NATIONAL",
+      "topic": "Transfer of Title, Deeds & Recording",
+      "question": "Voluntary transfer of title during life is:",
+      "choices": {
+        "A": "Descent (intestate succession)",
+        "B": "Alienation by deed",
+        "C": "Escheat",
+        "D": "Adverse possession"
+      },
+      "answer": "B",
+      "explanation": "**Alienation by deed** is the voluntary lifetime transfer of title.",
+      "choiceNotes": {
+        "A": "A is wrong — descent is *involuntary* transfer at death without a will.",
+        "C": "C is wrong — escheat is involuntary reversion to the state.",
+        "D": "D is wrong — adverse possession is involuntary loss."
+      }
+    },
+    {
+      "id": "q141",
+      "number": 141,
+      "portion": "NATIONAL",
+      "topic": "Transfer of Title, Deeds & Recording",
+      "question": "A bargain and sale deed typically:",
+      "choices": {
+        "A": "Contains full warranties",
+        "B": "Implies the grantor holds title but includes no (or limited) warranties against encumbrances",
+        "C": "Is the same as a quitclaim",
+        "D": "Requires the grantee to sign"
+      },
+      "answer": "B",
+      "explanation": "A **bargain and sale deed** implies ownership but generally lacks warranties against encumbrances (common in foreclosures/tax sales).",
+      "choiceNotes": {
+        "A": "A is wrong — no full warranties.",
+        "C": "C is wrong — a quitclaim doesn't even imply ownership.",
+        "D": "D is wrong — the grantee never signs a deed."
+      }
+    },
+    {
+      "id": "q142",
+      "number": 142,
+      "portion": "NATIONAL",
+      "topic": "Transfer of Title, Deeds & Recording",
+      "question": "The clause in a deed beginning \"to have and to hold,\" describing the extent of ownership conveyed, is the:",
+      "choices": {
+        "A": "Granting clause",
+        "B": "Habendum clause",
+        "C": "Acceleration clause",
+        "D": "Defeasance clause"
+      },
+      "answer": "B",
+      "explanation": "The **habendum clause** defines the estate being conveyed (\"to have and to hold\").",
+      "choiceNotes": {
+        "A": "A is wrong — the granting clause states the intent to convey.",
+        "C": "C and D are wrong — those are mortgage clauses.",
+        "D": "C and D are wrong — those are mortgage clauses."
+      }
+    },
+    {
+      "id": "q143",
+      "number": 143,
+      "portion": "NATIONAL",
+      "topic": "Transfer of Title, Deeds & Recording",
+      "question": "For a deed to transfer title, it must be:",
+      "choices": {
+        "A": "Recorded",
+        "B": "Delivered to and accepted by the grantee",
+        "C": "Notarized in all states",
+        "D": "Signed by the grantee"
+      },
+      "answer": "B",
+      "explanation": "Title passes upon **delivery and acceptance**, not upon recording.",
+      "choiceNotes": {
+        "A": "A is wrong — recording protects priority but isn't required to transfer title.",
+        "C": "C is wrong — notarization is typically needed *to record*, but delivery is what transfers title.",
+        "D": "D is wrong — the grantee doesn't sign."
+      }
+    },
+    {
+      "id": "q144",
+      "number": 144,
+      "portion": "NATIONAL",
+      "topic": "Transfer of Title, Deeds & Recording",
+      "question": "A cloud on title is:",
+      "choices": {
+        "A": "A weather condition affecting closing",
+        "B": "A claim or encumbrance that impairs clear title until resolved",
+        "C": "A type of title insurance",
+        "D": "A recorded deed"
+      },
+      "answer": "B",
+      "explanation": "A **cloud on title** is any claim/defect (old lien, break in chain) that must be cleared, sometimes via a **suit to quiet title**.",
+      "choiceNotes": {
+        "A": "A is wrong — nothing to do with weather.",
+        "C": "C is wrong — insurance protects against clouds; it isn't one.",
+        "D": "D is wrong — a properly recorded deed isn't itself a cloud."
+      }
+    },
+    {
+      "id": "q145",
+      "number": 145,
+      "portion": "NATIONAL",
+      "topic": "Leasing & Property Management",
+      "question": "In a *gross* lease, the tenant pays:",
+      "choices": {
+        "A": "A fixed rent while the landlord covers taxes, insurance, and maintenance",
+        "B": "Rent plus all property expenses",
+        "C": "A percentage of sales",
+        "D": "Only utilities"
+      },
+      "answer": "A",
+      "explanation": "In a **gross lease**, the tenant pays flat rent and the **landlord** absorbs the operating expenses — common in residential.",
+      "choiceNotes": {
+        "B": "B is wrong — that's a **net lease**.",
+        "C": "C is wrong — that's a **percentage lease**.",
+        "D": "D is wrong — gross rent isn't utilities-only."
+      }
+    },
+    {
+      "id": "q146",
+      "number": 146,
+      "portion": "NATIONAL",
+      "topic": "Leasing & Property Management",
+      "question": "In a *triple net* (NNN) lease, the tenant typically pays rent plus:",
+      "choices": {
+        "A": "Nothing else",
+        "B": "Taxes, insurance, and maintenance",
+        "C": "A share of the landlord's mortgage",
+        "D": "A percentage of gross sales"
+      },
+      "answer": "B",
+      "explanation": "**NNN** shifts **taxes, insurance, and maintenance** to the tenant — common in commercial/single-tenant retail.",
+      "choiceNotes": {
+        "A": "A is wrong — that's closer to a gross lease.",
+        "C": "C is wrong — tenants don't pay the landlord's mortgage.",
+        "D": "D is wrong — that's a percentage lease."
+      }
+    },
+    {
+      "id": "q147",
+      "number": 147,
+      "portion": "NATIONAL",
+      "topic": "Leasing & Property Management",
+      "question": "A lease common in shopping-center retail, where rent is based partly on the tenant's sales, is a:",
+      "choices": {
+        "A": "Gross lease",
+        "B": "Net lease",
+        "C": "Percentage lease",
+        "D": "Ground lease"
+      },
+      "answer": "C",
+      "explanation": "A **percentage lease** ties rent to a percentage of the tenant's **gross sales** (often base rent + percentage over a breakpoint).",
+      "choiceNotes": {
+        "A": "A and B are wrong — those are structured on expenses, not sales.",
+        "B": "A and B are wrong — those are structured on expenses, not sales.",
+        "D": "D is wrong — a ground lease is for land only."
+      }
+    },
+    {
+      "id": "q148",
+      "number": 148,
+      "portion": "NATIONAL",
+      "topic": "Leasing & Property Management",
+      "question": "A lease where the tenant rents only the land and owns the building/improvements is a:",
+      "choices": {
+        "A": "Percentage lease",
+        "B": "Ground lease",
+        "C": "Gross lease",
+        "D": "Proprietary lease"
+      },
+      "answer": "B",
+      "explanation": "A **ground lease** leases land; the tenant builds/owns improvements, usually long-term.",
+      "choiceNotes": {
+        "A": "A is wrong — percentage leases tie rent to sales.",
+        "C": "C is wrong — gross concerns expense allocation.",
+        "D": "D is wrong — a **proprietary lease** is a co-op resident's lease."
+      }
+    },
+    {
+      "id": "q149",
+      "number": 149,
+      "portion": "NATIONAL",
+      "topic": "Leasing & Property Management",
+      "question": "When a tenant transfers the *entire* remaining leasehold to another party, it is an:",
+      "choices": {
+        "A": "Sublease",
+        "B": "Assignment",
+        "C": "Novation",
+        "D": "Eviction"
+      },
+      "answer": "B",
+      "explanation": "Transferring the **whole** remaining term is an **assignment** (the original tenant often stays secondarily liable).",
+      "choiceNotes": {
+        "A": "A is wrong — a **sublease** transfers only *part* of the interest/term.",
+        "C": "C is wrong — novation would fully release the original tenant with the landlord's agreement.",
+        "D": "D is wrong — eviction is removal for cause."
+      }
+    },
+    {
+      "id": "q150",
+      "number": 150,
+      "portion": "NATIONAL",
+      "topic": "Leasing & Property Management",
+      "question": "A property manager's core fiduciary obligation to the owner is to:",
+      "choices": {
+        "A": "Maximize the manager's own fees",
+        "B": "Preserve and increase the property's value while achieving the owner's objectives",
+        "C": "Perform appraisals",
+        "D": "Approve zoning changes"
+      },
+      "answer": "B",
+      "explanation": "A manager acts as the owner's **general agent**, working to **protect/enhance value** and meet the owner's goals.",
+      "choiceNotes": {
+        "A": "A is wrong — self-dealing breaches loyalty.",
+        "C": "C is wrong — appraisal is an appraiser's job.",
+        "D": "D is wrong — managers don't approve zoning."
+      }
+    },
+    {
+      "id": "q151",
+      "number": 151,
+      "portion": "NATIONAL",
+      "topic": "Fair Housing",
+      "question": "The seven classes protected by the federal Fair Housing Act are:",
+      "choices": {
+        "A": "Race, color, religion, national origin, sex, familial status, disability",
+        "B": "Race, age, income, occupation, sex, marital status, disability",
+        "C": "Color, creed, citizenship, sex, age, disability, veteran status",
+        "D": "Race, religion, sexual orientation, age, sex, income, disability"
+      },
+      "answer": "A",
+      "explanation": "The federal classes: **race, color, religion, national origin, sex, familial status, disability**.",
+      "choiceNotes": {
+        "B": "B, C, D are wrong — each swaps in non-federal categories (age, income, marital status, sexual orientation, veteran status may be protected by *some* state/local laws, but aren't the federal seven).",
+        "C": "B, C, D are wrong — each swaps in non-federal categories (age, income, marital status, sexual orientation, veteran status may be protected by *some* state/local laws, but aren't the federal seven).",
+        "D": "B, C, D are wrong — each swaps in non-federal categories (age, income, marital status, sexual orientation, veteran status may be protected by *some* state/local laws, but aren't the federal seven)."
+      }
+    },
+    {
+      "id": "q152",
+      "number": 152,
+      "portion": "NATIONAL",
+      "topic": "Fair Housing",
+      "question": "Directing buyers toward or away from neighborhoods based on a protected class is:",
+      "choices": {
+        "A": "Blockbusting",
+        "B": "Steering",
+        "C": "Redlining",
+        "D": "Puffing"
+      },
+      "answer": "B",
+      "explanation": "**Steering** channels buyers by protected class, limiting housing choice.",
+      "choiceNotes": {
+        "A": "A is wrong — **blockbusting** scares owners into selling.",
+        "C": "C is wrong — **redlining** is a lender/insurer denying service by area.",
+        "D": "D is wrong — puffing is legal opinion."
+      }
+    },
+    {
+      "id": "q153",
+      "number": 153,
+      "portion": "NATIONAL",
+      "topic": "Fair Housing",
+      "question": "A lender refuses to make loans in certain neighborhoods based on their demographic makeup. This is:",
+      "choices": {
+        "A": "Steering",
+        "B": "Blockbusting",
+        "C": "Redlining",
+        "D": "Panic selling"
+      },
+      "answer": "C",
+      "explanation": "**Redlining** is discriminatory denial of lending/insurance by geographic area tied to protected classes.",
+      "choiceNotes": {
+        "A": "A and B are wrong — those are agent practices affecting buyers/owners, not lender geographic denial.",
+        "B": "A and B are wrong — those are agent practices affecting buyers/owners, not lender geographic denial.",
+        "D": "D is wrong — panic selling is another name for the effect of blockbusting."
+      }
+    },
+    {
+      "id": "q154",
+      "number": 154,
+      "portion": "NATIONAL",
+      "topic": "Fair Housing",
+      "question": "Which agency enforces the federal Fair Housing Act?",
+      "choices": {
+        "A": "The FHA (Federal Housing Administration)",
+        "B": "HUD (Department of Housing and Urban Development)",
+        "C": "The Federal Reserve",
+        "D": "The Department of Justice only"
+      },
+      "answer": "B",
+      "explanation": "**HUD** administers and enforces the Fair Housing Act (DOJ may litigate pattern-or-practice cases).",
+      "choiceNotes": {
+        "A": "A is wrong — the FHA insures loans; different role.",
+        "C": "C is wrong — the Fed handles monetary policy.",
+        "D": "D is wrong — DOJ assists but HUD is the primary administrator."
+      }
+    },
+    {
+      "id": "q155",
+      "number": 155,
+      "portion": "NATIONAL",
+      "topic": "Fair Housing",
+      "question": "The \"Mrs. Murphy\" exemption may apply to:",
+      "choices": {
+        "A": "Any apartment complex",
+        "B": "Owner-occupied buildings of four or fewer units, under limited conditions",
+        "C": "All single-family rentals with a broker",
+        "D": "Commercial property"
+      },
+      "answer": "B",
+      "explanation": "The limited exemption can apply to **owner-occupied 1–4 unit** dwellings — but **never** exempts discriminatory *advertising* or race discrimination.",
+      "choiceNotes": {
+        "A": "A is wrong — large complexes aren't covered.",
+        "C": "C is wrong — using a broker removes the FSBO exemption.",
+        "D": "D is wrong — this concerns residential dwellings."
+      }
+    },
+    {
+      "id": "q156",
+      "number": 156,
+      "portion": "NATIONAL",
+      "topic": "Fair Housing",
+      "question": "Which protected class received earlier, exception-free protection under the Civil Rights Act of 1866?",
+      "choices": {
+        "A": "Familial status",
+        "B": "Disability",
+        "C": "Race",
+        "D": "Sex"
+      },
+      "answer": "C",
+      "explanation": "The **Civil Rights Act of 1866** bars **race** discrimination in property with **no exceptions**.",
+      "choiceNotes": {
+        "A": "A, B, D are wrong — familial status and disability were added in 1988; sex in 1974. Race has the broadest, exception-free protection.",
+        "B": "A, B, D are wrong — familial status and disability were added in 1988; sex in 1974. Race has the broadest, exception-free protection.",
+        "D": "A, B, D are wrong — familial status and disability were added in 1988; sex in 1974. Race has the broadest, exception-free protection."
+      }
+    },
+    {
+      "id": "q157",
+      "number": 157,
+      "portion": "NATIONAL",
+      "topic": "Fair Housing",
+      "question": "Under the Fair Housing Act, a landlord must:",
+      "choices": {
+        "A": "Pay for a tenant's service animal",
+        "B": "Allow reasonable accommodations/modifications for tenants with disabilities",
+        "C": "Refuse families with children in adult-preferred buildings",
+        "D": "Charge higher deposits to disabled tenants"
+      },
+      "answer": "B",
+      "explanation": "Landlords must permit **reasonable accommodations and modifications** for disabled tenants (tenant generally pays for modifications).",
+      "choiceNotes": {
+        "A": "A is wrong — the landlord needn't fund the animal, though service/assistance animals are an accommodation, not \"pets.\"",
+        "C": "C is wrong — familial status is protected (limited senior-housing exceptions aside).",
+        "D": "D is wrong — charging more is discriminatory."
+      }
+    },
+    {
+      "id": "q158",
+      "number": 158,
+      "portion": "NATIONAL",
+      "topic": "Fair Housing",
+      "question": "Familial status protection covers:",
+      "choices": {
+        "A": "Only married couples",
+        "B": "Households with children under 18, and pregnant persons or those securing custody",
+        "C": "Only single parents",
+        "D": "Extended family living together"
+      },
+      "answer": "B",
+      "explanation": "**Familial status** protects families with **children under 18**, pregnant individuals, and those obtaining custody.",
+      "choiceNotes": {
+        "A": "A, C, D are wrong — the protection is about the presence of minor children, not marital or household configuration.",
+        "C": "A, C, D are wrong — the protection is about the presence of minor children, not marital or household configuration.",
+        "D": "A, C, D are wrong — the protection is about the presence of minor children, not marital or household configuration."
+      }
+    },
+    {
+      "id": "q159",
+      "number": 159,
+      "portion": "NATIONAL",
+      "topic": "Practice of Real Estate: Antitrust, Ethics, Advertising & Trust Accounts",
+      "question": "Competing brokerages agreeing to charge the same commission rate is:",
+      "choices": {
+        "A": "Legal cooperation",
+        "B": "Price-fixing, a per se antitrust violation",
+        "C": "A permissible referral",
+        "D": "A Fair Housing violation"
+      },
+      "answer": "B",
+      "explanation": "**Price-fixing** among competitors violates the Sherman Act **per se**. Commissions are always negotiable between a broker and their own client.",
+      "choiceNotes": {
+        "A": "A is wrong — coordinating prices isn't legitimate cooperation.",
+        "C": "C is wrong — it isn't a referral.",
+        "D": "D is wrong — it's antitrust, not fair housing."
+      }
+    },
+    {
+      "id": "q160",
+      "number": 160,
+      "portion": "NATIONAL",
+      "topic": "Practice of Real Estate: Antitrust, Ethics, Advertising & Trust Accounts",
+      "question": "Competing brokers agreeing not to deal with a particular discount broker is:",
+      "choices": {
+        "A": "A legal business choice",
+        "B": "A group boycott, a per se antitrust violation",
+        "C": "Market allocation",
+        "D": "Tie-in arrangement"
+      },
+      "answer": "B",
+      "explanation": "Agreeing collectively to refuse to work with a competitor is a **group boycott** — per se illegal.",
+      "choiceNotes": {
+        "A": "A is wrong — coordinated refusals harm competition.",
+        "C": "C is wrong — **market allocation** is dividing territories/customers.",
+        "D": "D is wrong — a **tie-in** forces buying one thing to get another."
+      }
+    },
+    {
+      "id": "q161",
+      "number": 161,
+      "portion": "NATIONAL",
+      "topic": "Practice of Real Estate: Antitrust, Ethics, Advertising & Trust Accounts",
+      "question": "Commingling is:",
+      "choices": {
+        "A": "Combining client trust funds with the broker's own operating funds",
+        "B": "Marketing to multiple neighborhoods",
+        "C": "Working with two buyers at once",
+        "D": "Splitting a commission"
+      },
+      "answer": "A",
+      "explanation": "**Commingling** — mixing client/escrow funds with the broker's own money — is prohibited; **conversion** (using client funds) is worse.",
+      "choiceNotes": {
+        "B": "B, C, D are wrong — none involve improper handling of trust funds.",
+        "C": "B, C, D are wrong — none involve improper handling of trust funds.",
+        "D": "B, C, D are wrong — none involve improper handling of trust funds."
+      }
+    },
+    {
+      "id": "q162",
+      "number": 162,
+      "portion": "NATIONAL",
+      "topic": "Practice of Real Estate: Antitrust, Ethics, Advertising & Trust Accounts",
+      "question": "A \"blind ad\" (advertising that hides the broker's identity) is generally:",
+      "choices": {
+        "A": "Encouraged for privacy",
+        "B": "Prohibited — ads must disclose the brokerage",
+        "C": "Required by RESPA",
+        "D": "Allowed for FSBO only"
+      },
+      "answer": "B",
+      "explanation": "Licensee advertising must **identify the brokerage**; **blind ads** are prohibited.",
+      "choiceNotes": {
+        "A": "A is wrong — concealment isn't allowed for licensees.",
+        "C": "C is wrong — RESPA doesn't require blind ads.",
+        "D": "D is wrong — FSBO sellers aren't licensees, but licensee ads must disclose."
+      }
+    },
+    {
+      "id": "q163",
+      "number": 163,
+      "portion": "NATIONAL",
+      "topic": "Practice of Real Estate: Antitrust, Ethics, Advertising & Trust Accounts",
+      "question": "Practicing law without a license (e.g., drafting complex custom contract clauses) by a licensee is:",
+      "choices": {
+        "A": "Encouraged to save clients money",
+        "B": "The unauthorized practice of law and should be avoided",
+        "C": "Required in every transaction",
+        "D": "A fiduciary duty"
+      },
+      "answer": "B",
+      "explanation": "Licensees must avoid the **unauthorized practice of law**; they fill in approved forms but shouldn't draft custom legal provisions.",
+      "choiceNotes": {
+        "A": "A, C, D are wrong — doing so exposes the licensee and client to risk; it's neither required nor a duty.",
+        "C": "A, C, D are wrong — doing so exposes the licensee and client to risk; it's neither required nor a duty.",
+        "D": "A, C, D are wrong — doing so exposes the licensee and client to risk; it's neither required nor a duty."
+      }
+    },
+    {
+      "id": "q164",
+      "number": 164,
+      "portion": "NATIONAL",
+      "topic": "Practice of Real Estate: Antitrust, Ethics, Advertising & Trust Accounts",
+      "question": "Earnest money a broker holds for a transaction must be:",
+      "choices": {
+        "A": "Deposited in the broker's personal account",
+        "B": "Kept in a separate trust/escrow account, not commingled",
+        "C": "Spent on marketing",
+        "D": "Given to the seller immediately"
+      },
+      "answer": "B",
+      "explanation": "Client funds go into a **separate trust/escrow account** and are disbursed only per the agreement, performance, or court order.",
+      "choiceNotes": {
+        "A": "A is wrong — that's commingling/conversion.",
+        "C": "C is wrong — client funds can't be spent by the broker.",
+        "D": "D is wrong — funds aren't released to the seller unilaterally before the deal closes."
+      }
+    },
+    {
+      "id": "q165",
+      "number": 165,
+      "portion": "NATIONAL",
+      "topic": "Real Estate Math (fully worked)",
+      "question": "A home sells for $325,000 at a 6% total commission. What is the total commission?",
+      "choices": {
+        "A": "$19,500",
+        "B": "$1,950",
+        "C": "$32,500",
+        "D": "$9,750"
+      },
+      "answer": "A",
+      "explanation": "$325,000 × 0.06 = **$19,500**.",
+      "choiceNotes": {
+        "B": "B — misplaces a decimal (0.6% instead of 6%).",
+        "C": "C — is 10% of the price.",
+        "D": "D — is only half (one side's split), not the *total*."
+      }
+    },
+    {
+      "id": "q166",
+      "number": 166,
+      "portion": "NATIONAL",
+      "topic": "Real Estate Math (fully worked)",
+      "question": "From Q165's $19,500, the listing brokerage keeps 50% and pays the other 50% to the selling brokerage. The listing agent then gets 60% of their brokerage's share. What does the listing *agent* receive?",
+      "choices": {
+        "A": "$9,750",
+        "B": "$5,850",
+        "C": "$11,700",
+        "D": "$3,900"
+      },
+      "answer": "B",
+      "explanation": "Listing brokerage share = $19,500 × 50% = $9,750. Agent's cut = $9,750 × 60% = **$5,850**.",
+      "choiceNotes": {
+        "A": "A — stops at the brokerage share (forgets the 60% split).",
+        "C": "C — applies 60% to the whole commission.",
+        "D": "D — uses 40% instead of 60%."
+      }
+    },
+    {
+      "id": "q167",
+      "number": 167,
+      "portion": "NATIONAL",
+      "topic": "Real Estate Math (fully worked)",
+      "question": "A seller wants to net $240,000 after a 4% commission (no other costs). What sale price is required?",
+      "choices": {
+        "A": "$249,600",
+        "B": "$250,000",
+        "C": "$230,400",
+        "D": "$248,000"
+      },
+      "answer": "B",
+      "explanation": "Net ÷ (1 − rate): $240,000 ÷ 0.96 = **$250,000**. Check: 4% of $250,000 = $10,000; $250,000 − $10,000 = $240,000. ✓",
+      "choiceNotes": {
+        "A": "A — wrongly *adds* 4% of the net ($9,600).",
+        "C": "C — subtracts instead of dividing.",
+        "D": "D — adds only a partial figure."
+      }
+    },
+    {
+      "id": "q168",
+      "number": 168,
+      "portion": "NATIONAL",
+      "topic": "Real Estate Math (fully worked)",
+      "question": "A buyer gets an 80% LTV loan on a $400,000 purchase (appraisal matches). What is the down payment?",
+      "choices": {
+        "A": "$80,000",
+        "B": "$320,000",
+        "C": "$8,000",
+        "D": "$40,000"
+      },
+      "answer": "A",
+      "explanation": "Loan = $400,000 × 0.80 = $320,000; down = $400,000 − $320,000 = **$80,000** (the 20% not financed).",
+      "choiceNotes": {
+        "B": "B — is the loan amount, not the down payment.",
+        "C": "C — misplaces a decimal.",
+        "D": "D — is 10%, not 20%."
+      }
+    },
+    {
+      "id": "q169",
+      "number": 169,
+      "portion": "NATIONAL",
+      "topic": "Real Estate Math (fully worked)",
+      "question": "A lender charges 2 discount points on a $300,000 loan. What is the dollar cost of the points?",
+      "choices": {
+        "A": "$600",
+        "B": "$6,000",
+        "C": "$60,000",
+        "D": "$3,000"
+      },
+      "answer": "B",
+      "explanation": "1 point = 1% of the loan. 2 × 1% × $300,000 = **$6,000**.",
+      "choiceNotes": {
+        "A": "A — and **C** are decimal-place errors.",
+        "D": "D — is only one point."
+      }
+    },
+    {
+      "id": "q170",
+      "number": 170,
+      "portion": "NATIONAL",
+      "topic": "Real Estate Math (fully worked)",
+      "question": "A property's net operating income is $84,000 and the market cap rate is 7%. What is the indicated value?",
+      "choices": {
+        "A": "$588,000",
+        "B": "$1,200,000",
+        "C": "$120,000",
+        "D": "$91,000"
+      },
+      "answer": "B",
+      "explanation": "Value = NOI ÷ cap rate = $84,000 ÷ 0.07 = **$1,200,000**.",
+      "choiceNotes": {
+        "A": "A — multiplies instead of dividing.",
+        "C": "C — divides by 0.70 (decimal error).",
+        "D": "D — adds 7% to NOI."
+      }
+    },
+    {
+      "id": "q171",
+      "number": 171,
+      "portion": "NATIONAL",
+      "topic": "Real Estate Math (fully worked)",
+      "question": "An investment property is listed at $960,000 and generates $80,000 in annual gross rent. What is the gross rent multiplier (GRM)?",
+      "choices": {
+        "A": "8",
+        "B": "12",
+        "C": "0.083",
+        "D": "120"
+      },
+      "answer": "B",
+      "explanation": "GRM = price ÷ gross rent = $960,000 ÷ $80,000 = **12**.",
+      "choiceNotes": {
+        "A": "A — divides by a wrong figure.",
+        "C": "C — inverts the ratio (rent ÷ price).",
+        "D": "D — misplaces a decimal."
+      }
+    },
+    {
+      "id": "q172",
+      "number": 172,
+      "portion": "NATIONAL",
+      "topic": "Real Estate Math (fully worked)",
+      "question": "A lot is 150 ft by 200 ft. How many acres is it (to two decimals)?",
+      "choices": {
+        "A": "0.69 acres",
+        "B": "30,000 acres",
+        "C": "0.14 acres",
+        "D": "6.89 acres"
+      },
+      "answer": "A",
+      "explanation": "Area = 150 × 200 = 30,000 sq ft; ÷ 43,560 = **0.69 acres**.",
+      "choiceNotes": {
+        "B": "B — leaves the answer in square feet.",
+        "C": "C — uses the wrong divisor.",
+        "D": "D — misplaces a decimal (would be \\~6.89 only for 300,000 sq ft)."
+      }
+    },
+    {
+      "id": "q173",
+      "number": 173,
+      "portion": "NATIONAL",
+      "topic": "Real Estate Math (fully worked)",
+      "question": "Annual property taxes are $4,380, paid in arrears, 365-day year. The sale closes on day 90 (seller responsible through closing). What is the seller's share, and how does it appear on the settlement statement?",
+      "choices": {
+        "A": "$1,080, debit seller / credit buyer",
+        "B": "$1,080, credit seller / debit buyer",
+        "C": "$3,300, debit seller",
+        "D": "$12, credit buyer"
+      },
+      "answer": "A",
+      "explanation": "Daily = $4,380 ÷ 365 = $12/day. Seller's 90 days × $12 = **$1,080**. Taxes in arrears aren't paid yet, so the seller owes their share to the buyer → **debit seller / credit buyer**.",
+      "choiceNotes": {
+        "B": "B — has the right number, wrong direction (in arrears = seller debit).",
+        "C": "C — charges the seller for the rest of the year.",
+        "D": "D — stops at the daily rate."
+      }
+    },
+    {
+      "id": "q174",
+      "number": 174,
+      "portion": "NATIONAL",
+      "topic": "Real Estate Math (fully worked)",
+      "question": "A property is assessed at $250,000 and the tax rate is 25 mills. What is the annual tax? (1 mill = $1 per $1,000 of assessed value.)",
+      "choices": {
+        "A": "$6,250",
+        "B": "$625",
+        "C": "$62,500",
+        "D": "$2,500"
+      },
+      "answer": "A",
+      "explanation": "25 mills = $25 per $1,000. $250,000 ÷ $1,000 = 250 units × $25 = **$6,250** (or $250,000 × 0.025).",
+      "choiceNotes": {
+        "B": "B — and **C** are decimal-place errors.",
+        "D": "D — uses 10 mills."
+      }
+    },
+    {
+      "id": "q175",
+      "number": 175,
+      "portion": "NATIONAL",
+      "topic": "Real Estate Math (fully worked)",
+      "question": "A borrower's loan is $200,000 at 6% annual interest. What is one month's interest (simple)?",
+      "choices": {
+        "A": "$1,000",
+        "B": "$12,000",
+        "C": "$100",
+        "D": "$600"
+      },
+      "answer": "A",
+      "explanation": "Annual interest = $200,000 × 0.06 = $12,000; ÷ 12 = **$1,000/month**.",
+      "choiceNotes": {
+        "B": "B — is the *annual* interest.",
+        "C": "C — and **D** are decimal or fraction errors."
+      }
+    },
+    {
+      "id": "q176",
+      "number": 176,
+      "portion": "NATIONAL",
+      "topic": "Real Estate Math (fully worked)",
+      "question": "An investor buys for $180,000, spends $20,000 on improvements, and sells for $250,000. What is the percentage of profit on total cost?",
+      "choices": {
+        "A": "25%",
+        "B": "40%",
+        "C": "20%",
+        "D": "28%"
+      },
+      "answer": "A",
+      "explanation": "Total cost = $180,000 + $20,000 = $200,000. Profit = $250,000 − $200,000 = $50,000. $50,000 ÷ $200,000 = **25%**.",
+      "choiceNotes": {
+        "B": "B — divides profit by the original price only, wrongly.",
+        "C": "C — ignores improvements in the base.",
+        "D": "D — uses the sale price as the base."
+      }
+    },
+    {
+      "id": "q177",
+      "number": 177,
+      "portion": "KY_STATE",
+      "topic": "Kentucky Real Estate Commission (KREC)",
+      "question": "The Kentucky Real Estate Commission's core functions include all EXCEPT:",
+      "choices": {
+        "A": "Issuing and renewing licenses",
+        "B": "Investigating complaints and disciplining licensees",
+        "C": "Setting the commission rates brokers must charge",
+        "D": "Auditing escrow accounts and administering the Recovery Fund"
+      },
+      "answer": "C",
+      "explanation": "KREC regulates licensing and conduct, but **commission rates are always negotiable** — no government body sets them (and fixing them violates antitrust law).",
+      "choiceNotes": {
+        "A": "A, B, D are wrong choices — each is a genuine KREC function.",
+        "B": "A, B, D are wrong choices — each is a genuine KREC function.",
+        "D": "A, B, D are wrong choices — each is a genuine KREC function.",
+        "C": "C is correct as the answer — KREC does not set commissions."
+      }
+    },
+    {
+      "id": "q178",
+      "number": 178,
+      "portion": "KY_STATE",
+      "topic": "Kentucky Real Estate Commission (KREC)",
+      "question": "KREC's disciplinary authority allows it to:",
+      "choices": {
+        "A": "Imprison licensees directly",
+        "B": "Suspend or revoke licenses, levy civil fines, order probation, and require education",
+        "C": "Set property values",
+        "D": "Override federal fair housing law"
+      },
+      "answer": "B",
+      "explanation": "KREC may **suspend/revoke**, **fine** (up to the statutory cap), impose **probation**, reprimand, and require education. Criminal penalties come from the courts, not KREC.",
+      "choiceNotes": {
+        "A": "A is wrong — imprisonment is a court function, not KREC's.",
+        "C": "C and D are wrong — outside KREC's authority.",
+        "D": "C and D are wrong — outside KREC's authority."
+      }
+    },
+    {
+      "id": "q179",
+      "number": 179,
+      "portion": "KY_STATE",
+      "topic": "Kentucky Real Estate Commission (KREC)",
+      "question": "The fund KREC maintains to reimburse people defrauded by a licensee is the:",
+      "choices": {
+        "A": "Errors & Omissions policy",
+        "B": "Education, Research, and Recovery Fund",
+        "C": "Escrow account",
+        "D": "Guaranty bond"
+      },
+      "answer": "B",
+      "explanation": "The **Education, Research, and Recovery Fund** reimburses aggrieved parties who can't collect from a licensee found to have committed fraud under KRS 324.160.",
+      "choiceNotes": {
+        "A": "A is wrong — E&O is private insurance carried by licensees.",
+        "C": "C is wrong — escrow holds transaction funds.",
+        "D": "D is wrong — not the mechanism used in Kentucky."
+      }
+    },
+    {
+      "id": "q180",
+      "number": 180,
+      "portion": "KY_STATE",
+      "topic": "Kentucky Real Estate Commission (KREC)",
+      "question": "KREC investigations of a complaint generally proceed under:",
+      "choices": {
+        "A": "Federal district court rules",
+        "B": "Kentucky's administrative hearing process (KRS Chapter 13B) after a sworn complaint",
+        "C": "Small claims court",
+        "D": "Arbitration by the local board of REALTORS®"
+      },
+      "answer": "B",
+      "explanation": "A notarized **sworn complaint** initiates review; contested cases proceed under **KRS Chapter 13B** administrative hearings, with appeal to Circuit Court.",
+      "choiceNotes": {
+        "A": "A and C are wrong — these are administrative, not federal or small-claims, proceedings.",
+        "C": "A and C are wrong — these are administrative, not federal or small-claims, proceedings.",
+        "D": "D is wrong — a private board isn't the statutory disciplinary forum."
+      }
+    },
+    {
+      "id": "q181",
+      "number": 181,
+      "portion": "KY_STATE",
+      "topic": "Kentucky Licensing Requirements",
+      "question": "To obtain a Kentucky sales associate license, an applicant must be at least:",
+      "choices": {
+        "A": "16",
+        "B": "18",
+        "C": "21",
+        "D": "24"
+      },
+      "answer": "B",
+      "explanation": "Kentucky requires sales associate applicants to be **18** with a high school diploma or GED.",
+      "choiceNotes": {
+        "A": "A is wrong — 16 is too young.",
+        "C": "C is wrong — 21 isn't the threshold.",
+        "D": "D is wrong — 24 is associated with *broker* experience timelines, not the salesperson age minimum."
+      }
+    },
+    {
+      "id": "q182",
+      "number": 182,
+      "portion": "KY_STATE",
+      "topic": "Kentucky Licensing Requirements",
+      "question": "Kentucky pre-licensing education for a sales associate is:",
+      "choices": {
+        "A": "40 clock hours",
+        "B": "60 clock hours",
+        "C": "96 clock hours (or 6 college credit hours)",
+        "D": "120 clock hours"
+      },
+      "answer": "C",
+      "explanation": "**96 clock hours** (or **6 college credit hours**) of KREC-approved education.",
+      "choiceNotes": {
+        "A": "A is wrong — 40 hours is the reciprocity/law course for out-of-state applicants.",
+        "B": "B and D are wrong — distractors.",
+        "D": "B and D are wrong — distractors."
+      }
+    },
+    {
+      "id": "q183",
+      "number": 183,
+      "portion": "KY_STATE",
+      "topic": "Kentucky Licensing Requirements",
+      "question": "Kentucky broker applicants generally need experience of:",
+      "choices": {
+        "A": "No experience required",
+        "B": "24 months of active experience (averaging \\~20 hours/week) plus additional education",
+        "C": "6 months as a sales associate",
+        "D": "10 years in any field"
+      },
+      "answer": "B",
+      "explanation": "Brokers need roughly **24 months** of active sales-associate experience (\\~20 hrs/week) plus **336 classroom hours** (including a 48-hour Brokerage Management course).",
+      "choiceNotes": {
+        "A": "A is wrong — experience is required for brokers.",
+        "C": "C is wrong — six months is far short.",
+        "D": "D is wrong — not the standard."
+      }
+    },
+    {
+      "id": "q184",
+      "number": 184,
+      "portion": "KY_STATE",
+      "topic": "Kentucky Licensing Requirements",
+      "question": "Before scheduling the Kentucky exam, an applicant must complete a:",
+      "choices": {
+        "A": "Credit check only",
+        "B": "Criminal background check (FBI/state), which must be done before registering",
+        "C": "Property appraisal",
+        "D": "Continuing education course"
+      },
+      "answer": "B",
+      "explanation": "A **criminal background check** must be completed **before** registering for the exam, or results may be voided.",
+      "choiceNotes": {
+        "A": "A is wrong — it's a criminal, not merely credit, check.",
+        "C": "C and D are wrong — unrelated to eligibility to sit the exam.",
+        "D": "C and D are wrong — unrelated to eligibility to sit the exam."
+      }
+    },
+    {
+      "id": "q185",
+      "number": 185,
+      "portion": "KY_STATE",
+      "topic": "Kentucky Licensing Requirements",
+      "question": "Kentucky requires all active licensees to carry:",
+      "choices": {
+        "A": "Title insurance",
+        "B": "Errors & Omissions (E&O) insurance",
+        "C": "Life insurance",
+        "D": "A surety bond in lieu of a license"
+      },
+      "answer": "B",
+      "explanation": "Active Kentucky licensees must maintain **E&O insurance** (KRS 324.395 / 201 KAR 11:220).",
+      "choiceNotes": {
+        "A": "A, C, D are wrong — none is the mandated licensee coverage.",
+        "C": "A, C, D are wrong — none is the mandated licensee coverage.",
+        "D": "A, C, D are wrong — none is the mandated licensee coverage."
+      }
+    },
+    {
+      "id": "q186",
+      "number": 186,
+      "portion": "KY_STATE",
+      "topic": "Kentucky Licensing Requirements",
+      "question": "After passing both exam portions, a Kentucky applicant must apply for licensure within:",
+      "choices": {
+        "A": "10 days",
+        "B": "30 days",
+        "C": "60 days",
+        "D": "1 year"
+      },
+      "answer": "C",
+      "explanation": "Apply within **60 days** of passing both portions. *(Verify the current window on krec.ky.gov, as deadlines can change.)*",
+      "choiceNotes": {
+        "A": "A, B, D are wrong — not the stated application window.",
+        "B": "A, B, D are wrong — not the stated application window.",
+        "D": "A, B, D are wrong — not the stated application window."
+      }
+    },
+    {
+      "id": "q187",
+      "number": 187,
+      "portion": "KY_STATE",
+      "topic": "Kentucky Licensing Requirements",
+      "question": "KREC recognizes reciprocity/license recognition agreements with which states (per KREC's official list)?",
+      "choices": {
+        "A": "All 50 states",
+        "B": "Florida, Tennessee, Mississippi, and a Memorandum of Agreement regarding Ohio",
+        "C": "Only neighboring states automatically",
+        "D": "None"
+      },
+      "answer": "B",
+      "explanation": "Per KREC, agreements exist with **Florida, Tennessee, Mississippi**, plus a **Memorandum regarding Ohio**. *(Third-party sites sometimes list others — rely on KREC.)*",
+      "choiceNotes": {
+        "A": "A, C, D are wrong — reciprocity is limited to the official list, not universal, automatic, or nonexistent.",
+        "C": "A, C, D are wrong — reciprocity is limited to the official list, not universal, automatic, or nonexistent.",
+        "D": "A, C, D are wrong — reciprocity is limited to the official list, not universal, automatic, or nonexistent."
+      }
+    },
+    {
+      "id": "q188",
+      "number": 188,
+      "portion": "KY_STATE",
+      "topic": "Renewal, Continuing & Post-License Education",
+      "question": "New Kentucky sales associates must complete post-license education (PLE) of:",
+      "choices": {
+        "A": "6 hours in the first year",
+        "B": "48 hours within the first two years",
+        "C": "96 hours within five years",
+        "D": "None"
+      },
+      "answer": "B",
+      "explanation": "New licensees owe **48 hours of PLE within their first two years**; failure cancels the license.",
+      "choiceNotes": {
+        "A": "A is wrong — that's closer to annual CE, not PLE.",
+        "C": "C is wrong — 96 is *pre*-licensing.",
+        "D": "D is wrong — PLE is mandatory."
+      }
+    },
+    {
+      "id": "q189",
+      "number": 189,
+      "portion": "KY_STATE",
+      "topic": "Renewal, Continuing & Post-License Education",
+      "question": "Ongoing continuing education (CE) for established Kentucky licensees is generally:",
+      "choices": {
+        "A": "6 hours per year (including law hours), 12 per biennial period",
+        "B": "3 hours every 5 years",
+        "C": "40 hours per year",
+        "D": "None after the first renewal"
+      },
+      "answer": "A",
+      "explanation": "Kentucky CE is about **6 hours/year (with required law hours), 12 per two-year cycle**, plus a Core Course periodically. *(Confirm current specifics with KREC.)*",
+      "choiceNotes": {
+        "B": "B, C, D are wrong — not the Kentucky standard.",
+        "C": "B, C, D are wrong — not the Kentucky standard.",
+        "D": "B, C, D are wrong — not the Kentucky standard."
+      }
+    },
+    {
+      "id": "q190",
+      "number": 190,
+      "portion": "KY_STATE",
+      "topic": "Renewal, Continuing & Post-License Education",
+      "question": "Kentucky licenses generally renew:",
+      "choices": {
+        "A": "Monthly",
+        "B": "On a biennial cycle set by KREC",
+        "C": "Only once, permanently",
+        "D": "Every ten years"
+      },
+      "answer": "B",
+      "explanation": "Kentucky uses a **biennial renewal** cycle. *(Verify current renewal dates on krec.ky.gov.)*",
+      "choiceNotes": {
+        "A": "A, C, D are wrong — not the renewal frequency.",
+        "C": "A, C, D are wrong — not the renewal frequency.",
+        "D": "A, C, D are wrong — not the renewal frequency."
+      }
+    },
+    {
+      "id": "q191",
+      "number": 191,
+      "portion": "KY_STATE",
+      "topic": "Renewal, Continuing & Post-License Education",
+      "question": "During their first two calendar years, new licensees completing PLE are typically:",
+      "choices": {
+        "A": "Also required to complete regular CE simultaneously",
+        "B": "Exempt from regular CE while completing PLE",
+        "C": "Barred from practicing",
+        "D": "Required to retake the licensing exam"
+      },
+      "answer": "B",
+      "explanation": "New licensees generally focus on **PLE** and are **exempt from regular CE** during those first two years.",
+      "choiceNotes": {
+        "A": "A is wrong — PLE substitutes for CE in that window.",
+        "C": "C and D are wrong — they may practice and needn't retake the exam.",
+        "D": "C and D are wrong — they may practice and needn't retake the exam."
+      }
+    },
+    {
+      "id": "q192",
+      "number": 192,
+      "portion": "KY_STATE",
+      "topic": "Brokerage, Escrow & Trust Accounts",
+      "question": "Earnest money received must be deposited into the principal broker's escrow account within:",
+      "choices": {
+        "A": "The same business day, always",
+        "B": "3 business days of receipt by the principal broker or an affiliated licensee",
+        "C": "10 business days",
+        "D": "30 days"
+      },
+      "answer": "B",
+      "explanation": "Kentucky requires deposit **without unreasonable delay — within 3 business days** of receipt.",
+      "choiceNotes": {
+        "A": "A is wrong — stricter than the rule.",
+        "C": "C and D are wrong — too long.",
+        "D": "C and D are wrong — too long."
+      }
+    },
+    {
+      "id": "q193",
+      "number": 193,
+      "portion": "KY_STATE",
+      "topic": "Brokerage, Escrow & Trust Accounts",
+      "question": "Disputed escrow funds may be released by the Kentucky broker only upon:",
+      "choices": {
+        "A": "The broker's own judgment of fault",
+        "B": "Performance/closing, written agreement of all parties, or a court order (with a 60-day certified-letter process available)",
+        "C": "One party's verbal demand",
+        "D": "Expiration of 15 days"
+      },
+      "answer": "B",
+      "explanation": "Release requires **performance, all-party written agreement, or a court order**; a **60-day certified-letter** procedure lets the broker act if no litigation/release follows.",
+      "choiceNotes": {
+        "A": "A is wrong — the broker isn't a judge of the dispute.",
+        "C": "C is wrong — one party can't unilaterally demand release.",
+        "D": "D is wrong — 15 days isn't the mechanism."
+      }
+    },
+    {
+      "id": "q194",
+      "number": 194,
+      "portion": "KY_STATE",
+      "topic": "Brokerage, Escrow & Trust Accounts",
+      "question": "A Kentucky principal broker must keep transaction records for:",
+      "choices": {
+        "A": "1 year",
+        "B": "3 years",
+        "C": "5 years",
+        "D": "Indefinitely"
+      },
+      "answer": "C",
+      "explanation": "Records must be retained **5 years** following the transaction's conclusion or failure (201 KAR 11:121).",
+      "choiceNotes": {
+        "A": "A, B, D are wrong — five years is the standard.",
+        "B": "A, B, D are wrong — five years is the standard.",
+        "D": "A, B, D are wrong — five years is the standard."
+      }
+    },
+    {
+      "id": "q195",
+      "number": 195,
+      "portion": "KY_STATE",
+      "topic": "Brokerage, Escrow & Trust Accounts",
+      "question": "Commingling client escrow funds with the broker's operating account in Kentucky is:",
+      "choices": {
+        "A": "Allowed for small amounts",
+        "B": "Prohibited",
+        "C": "Required for accounting",
+        "D": "Allowed with the seller's consent"
+      },
+      "answer": "B",
+      "explanation": "**Commingling is prohibited**; client funds must stay in a separate escrow account, and property-management funds in their own account.",
+      "choiceNotes": {
+        "A": "A, C, D are wrong — no exception permits mixing client funds with the broker's own.",
+        "C": "A, C, D are wrong — no exception permits mixing client funds with the broker's own.",
+        "D": "A, C, D are wrong — no exception permits mixing client funds with the broker's own."
+      }
+    },
+    {
+      "id": "q196",
+      "number": 196,
+      "portion": "KY_STATE",
+      "topic": "Kentucky Agency, Disclosures & Advertising",
+      "question": "Kentucky's Seller's Disclosure of Property Condition (KREC Form 402) is based on:",
+      "choices": {
+        "A": "A required professional inspection",
+        "B": "The seller's actual knowledge (no duty to inspect)",
+        "C": "The buyer's agent's investigation",
+        "D": "An appraisal"
+      },
+      "answer": "B",
+      "explanation": "Form 402 reflects the **seller's actual knowledge**; sellers need not inspect. Known **meth contamination** must be disclosed (failure is a Class D felony).",
+      "choiceNotes": {
+        "A": "A is wrong — no inspection is required to complete it.",
+        "C": "C is wrong — it's the seller's disclosure.",
+        "D": "D is wrong — appraisal concerns value, not condition."
+      }
+    },
+    {
+      "id": "q197",
+      "number": 197,
+      "portion": "KY_STATE",
+      "topic": "Kentucky Agency, Disclosures & Advertising",
+      "question": "In Kentucky, designated agency means:",
+      "choices": {
+        "A": "One agent represents both parties",
+        "B": "The principal broker designates different affiliated licensees to represent buyer and seller separately in the same transaction",
+        "C": "The MLS assigns an agent",
+        "D": "An agent licensed in another state"
+      },
+      "answer": "B",
+      "explanation": "The **principal broker designates** separate licensees for each side, each owing full duties to their own client.",
+      "choiceNotes": {
+        "A": "A is wrong — that's dual agency by one person.",
+        "C": "C and D are wrong — invented/unrelated.",
+        "D": "C and D are wrong — invented/unrelated."
+      }
+    },
+    {
+      "id": "q198",
+      "number": 198,
+      "portion": "KY_STATE",
+      "topic": "Kentucky Agency, Disclosures & Advertising",
+      "question": "Under Kentucky advertising rules (201 KAR 11:105), advertising a specific property generally requires:",
+      "choices": {
+        "A": "No consent",
+        "B": "The owner's consent, and the ad must not be false, misleading, or deceptive",
+        "C": "KREC pre-approval of every ad",
+        "D": "Only the buyer's consent"
+      },
+      "answer": "B",
+      "explanation": "Advertising a specific property requires the **owner's consent**, and all advertising must avoid being **false/misleading/deceptive**; the principal broker is responsible for reviewing ads.",
+      "choiceNotes": {
+        "A": "A is wrong — consent is required.",
+        "C": "C is wrong — KREC doesn't pre-approve each ad.",
+        "D": "D is wrong — it's the owner's, not the buyer's, consent."
+      }
+    },
+    {
+      "id": "q199",
+      "number": 199,
+      "portion": "KY_STATE",
+      "topic": "Kentucky Discipline & Recovery Fund",
+      "question": "The maximum civil fine KREC may levy per violation, and the wait to reapply after revocation, are:",
+      "choices": {
+        "A": "$500 fine; 3-year wait",
+        "B": "$1,000 fine; 5-year wait",
+        "C": "$5,000 fine; 2-year wait",
+        "D": "$2,500 fine; 10-year wait"
+      },
+      "answer": "B",
+      "explanation": "KREC fines are capped at **$1,000 per violation** (KRS 324.160); after **revocation**, no new license for **5 years** (KRS 324.220).",
+      "choiceNotes": {
+        "A": "A, C, D are wrong — incorrect on one or both figures.",
+        "C": "A, C, D are wrong — incorrect on one or both figures.",
+        "D": "A, C, D are wrong — incorrect on one or both figures."
+      }
+    },
+    {
+      "id": "q200",
+      "number": 200,
+      "portion": "KY_STATE",
+      "topic": "Kentucky Discipline & Recovery Fund",
+      "question": "The Kentucky Recovery Fund pays a maximum of ______ per claimant, ______ combined against one licensee, and maintains a minimum balance of ______.",
+      "choices": {
+        "A": "$10,000 / $25,000 / $200,000",
+        "B": "$20,000 / $50,000 / $400,000",
+        "C": "$50,000 / $100,000 / $500,000",
+        "D": "$25,000 / $75,000 / $300,000"
+      },
+      "answer": "B",
+      "explanation": "**$20,000 per claimant**, **$50,000 combined** against one licensee, **$400,000 minimum** fund balance (KRS 324.410). All three appear as distractors for each other — learn what each number measures.",
+      "choiceNotes": {
+        "A": "A, C, D are wrong — none matches all three statutory figures.",
+        "C": "A, C, D are wrong — none matches all three statutory figures.",
+        "D": "A, C, D are wrong — none matches all three statutory figures."
+      }
+    }
+  ]
+}
